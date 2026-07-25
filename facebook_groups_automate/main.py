@@ -1,28 +1,63 @@
-from config import FACEBOOK_EMAIL, FACEBOOK_PASSWORD, GROUPS
+from config import (
+    FACEBOOK_EMAIL, FACEBOOK_PASSWORD, GROUPS,
+    KEYWORDS_TO_JOIN, POST_TO_PROFILE, MEDIA_PATH,
+    DEFAULT_POST_TEXT, MAX_GROUPS_TO_JOIN, MAX_GROUPS_TO_POST
+)
 from facebook_poster import FacebookPoster
 from utils import log, get_last_run, set_last_run, human_delay
+from reporter import ExecutionTracker
 import os
+import getpass
+import json
 
-def process_groups(poster, groups, image_path=None):
+
+def process_groups(poster, groups, default_post_text, media_path=None, tracker=None):
     successful_posts = 0
     failed_posts = 0
     
     for group in groups:
+        url = group.get("url", "").strip()
+        group_name = group.get("name", url)
+        
+        # Check if browser is still active before continuing
+        if not poster.is_session_active():
+            log("Browser window was closed or session was lost. Skipping remaining group posts.")
+            # Mark all remaining groups as failed due to session loss
+            idx = groups.index(group)
+            for rem in groups[idx:]:
+                rem_url = rem.get("url", "").strip()
+                rem_name = rem.get("name", rem_url)
+                failed_posts += 1
+                if tracker:
+                    tracker.add_breakdown(rem_name, rem_url, "post", "FAILED", "Browser session was closed or lost")
+            break
+
         try:
-            url = group["url"]
-            message = group.get("message", "Automated post for training and placement updates.")
+            if not url:
+                log(f"Skipping group '{group_name}' - No URL provided in groups_config.json.")
+                if tracker:
+                    tracker.add_breakdown(group_name, "", "post", "FAILED", "No URL provided")
+                continue
+
+            # Use group specific message if defined, otherwise default text
+            message = group.get("message", default_post_text)
             
-            log(f"\nProcessing group: {group.get('name', url)}")
-            poster.post_to_group(url, message, image_path=image_path)
+            log(f"\nProcessing group: {group_name}")
+            poster.post_to_group(url, message, image_path=media_path)
             successful_posts += 1
+            if tracker:
+                tracker.add_breakdown(group_name, url, "post", "SUCCESS", "Posted successfully")
             
-            # Add a longer delay between groups to appear more human-like
-            human_delay(10, 15)
-            
+            # Wait 1-2 minutes before next group to appear human-like
+            log("Waiting 1 min   before the next action to mimic human delay...")
+            human_delay(50, 60)
+        
         except Exception as e:
             log(f"Failed to process group {group.get('name', url)}: {str(e)}")
             failed_posts += 1
-            # If we encounter an error, wait longer before trying the next group
+            if tracker:
+                tracker.add_breakdown(group_name, url or "", "post", "FAILED", str(e))
+            log("Waiting 20-30 Sec after failure...")
             human_delay(20, 30)
             continue
     
@@ -36,37 +71,183 @@ def main():
     else:
         log("This is the first run.")
 
-    # Check if flyer exists
-    image_path = None
-    if os.path.exists("WBL_Flyer.pdf"):
-        image_path = os.path.abspath("WBL_Flyer.pdf")
-        log(f"Found flyer at: {image_path}")
-    else:
-        log("No flyer found. Will post without image.")
+    tracker = ExecutionTracker("Post Automation")
+    successful = 0
+    failed = 0
+    profile_posted = False
+    run_status = "SUCCESS"
 
-    poster = None
+    print("\n" + "="*50)
+    print("      FACEBOOK POST AUTOMATION (NON-INTERACTIVE)      ")
+    print("="*50)
+
     try:
-        # Initialize the poster with headless=False for better visibility
-        poster = FacebookPoster(FACEBOOK_EMAIL, FACEBOOK_PASSWORD, headless=False)
-        
-        # Login to Facebook
-        poster.login()
-        
-        # Process all groups
-        successful, failed = process_groups(poster, GROUPS, image_path)
-        
-        # Log summary
-        log(f"\nAutomation Summary:")
-        log(f"Successfully posted to {successful} groups")
-        log(f"Failed to post to {failed} groups")
-        
+        # Load from config without interactive terminal prompts
+        email = FACEBOOK_EMAIL
+        if not email:
+            log("Error: FACEBOOK_EMAIL is required. Please check cred.env.")
+            run_status = "FAILED"
+            return
+
+        password = FACEBOOK_PASSWORD
+        if not password:
+            log("Error: FACEBOOK_PASSWORD is required. Please check cred.env.")
+            run_status = "FAILED"
+            return
+
+        keywords = KEYWORDS_TO_JOIN
+        post_text = DEFAULT_POST_TEXT
+        if not post_text:
+            log("Error: DEFAULT_POST_TEXT is required. Please check info.json.")
+            run_status = "FAILED"
+            return
+
+        media_path = MEDIA_PATH
+        post_to_profile = POST_TO_PROFILE
+
+        # Resolve and validate media path (with support for remote URLs)
+        downloaded_temp_file = None
+        if media_path:
+            media_path = media_path.strip('\'"')
+            if media_path.lower().startswith(("http://", "https://")):
+                log(f"Media path is a remote URL: {media_path}")
+                log("Downloading media to a local temporary file...")
+                try:
+                    import urllib.request
+                    import urllib.parse
+                    parsed_url = urllib.parse.urlparse(media_path)
+                    _, ext = os.path.splitext(parsed_url.path)
+                    # Fallback to .jpg if no extension found or it is invalid
+                    if not ext or len(ext) > 5:
+                        ext = ".jpg"
+                    
+                    temp_filename = f"temp_media{ext}"
+                    temp_dir = os.path.abspath(os.path.dirname(__file__))
+                    temp_filepath = os.path.join(temp_dir, temp_filename)
+                    
+                    # Use a standard user-agent to bypass basic scrape protection
+                    headers = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'}
+                    req = urllib.request.Request(media_path, headers=headers)
+                    with urllib.request.urlopen(req) as response, open(temp_filepath, 'wb') as out_file:
+                        out_file.write(response.read())
+                    
+                    media_path = temp_filepath
+                    downloaded_temp_file = temp_filepath
+                    log(f"Successfully downloaded media to: {media_path}")
+                except Exception as e:
+                    log(f"Error downloading media from URL: {str(e)}")
+                    media_path = None
+            else:
+                if os.path.exists(media_path):
+                    media_path = os.path.abspath(media_path)
+                    log(f"Using local media file: {media_path}")
+                else:
+                    log(f"Warning: Specified local media file not found: {media_path}")
+                    media_path = None
+        else:
+            log("No media file provided. Posting text only.")
+
+        print("="*50 + "\n")
+
+        poster = None
+        try:
+            # Initialize the poster with headless=False for better visibility
+            poster = FacebookPoster(email, password, headless=False)
+            
+            # Login to Facebook
+            poster.login()
+
+            # Phase 1: Auto-join groups by keywords
+            if keywords:
+                log(f"Starting group auto-joining for keywords: {keywords}")
+                poster.search_and_join_groups(keywords, max_join_per_keyword=2, tracker=tracker)
+                log("Completed auto-joining phase. Waiting 1min before posting...")
+                human_delay(50, 60)
+
+            # Phase 2: Post to own profile/account
+            if post_to_profile:
+                if not poster.is_session_active():
+                    log("Browser window was closed or session lost. Skipping profile post.")
+                    tracker.add_breakdown("Personal Profile", "https://www.facebook.com/me", "profile_post", "FAILED", "Browser window was closed or session lost")
+                    run_status = "FAILED"
+                    return
+                
+                log("Posting to personal profile page...")
+                try:
+                    poster.post_to_profile(post_text, media_path)
+                    profile_posted = True
+                    log("Successfully posted to profile. Waiting 1 minute before posting to groups...")
+                    tracker.add_breakdown("Personal Profile", "https://www.facebook.com/me", "profile_post", "SUCCESS", "Posted to profile successfully")
+                    human_delay(50, 60)
+                except Exception as e:
+                    log(f"Failed to post to profile: {str(e)}")
+                    tracker.add_breakdown("Personal Profile", "https://www.facebook.com/me", "profile_post", "FAILED", str(e))
+                    run_status = "WARNINGS"
+            
+            # Phase 3: Process all listed groups (Reloading to include any newly auto-joined groups from Phase 1)
+            if not poster.is_session_active():
+                log("Browser window was closed or session lost. Skipping group posting phase.")
+                run_status = "FAILED"
+                return
+
+            from config import config_path
+            try:
+                with open(config_path, "r", encoding="utf-8") as f:
+                    active_groups = json.load(f)
+                log(f"Reloaded target groups from {config_path} (Total groups: {len(active_groups)}).")
+            except Exception as e:
+                log(f"Error reloading group config: {str(e)}. Using initial list instead.")
+                active_groups = GROUPS
+
+            # Select randomly up to 3 groups present in groups_config.json
+            import random
+            if active_groups:
+                num_to_select = min(3, len(active_groups))
+                target_groups = random.sample(active_groups, num_to_select)
+                log(f"Selected {num_to_select} random groups to post to: {[g.get('name', g.get('url')) for g in target_groups]}")
+            else:
+                target_groups = []
+                log("No groups present in groups_config.json.")
+            
+            successful, failed = process_groups(poster, target_groups, post_text, media_path, tracker=tracker)
+            
+            # Log summary
+            log(f"\nAutomation Summary:")
+            log(f"Successfully posted to {successful} groups")
+            log(f"Failed to post to {failed} groups")
+            
+            if failed > 0:
+                run_status = "WARNINGS"
+            
+        except Exception as e:
+            log(f"An error occurred during automation: {str(e)}")
+            run_status = "FAILED"
+        finally:
+            if poster:
+                poster.close()
+            # Clean up downloaded temp file if it exists
+            if downloaded_temp_file and os.path.exists(downloaded_temp_file):
+                try:
+                    os.remove(downloaded_temp_file)
+                    log(f"Cleaned up temporary media file: {downloaded_temp_file}")
+                except Exception as e:
+                    log(f"Failed to delete temp media file: {str(e)}")
+            now = set_last_run()
+            log(f"Updated last run to: {now}")
+            
     except Exception as e:
-        log(f"An error occurred during automation: {str(e)}")
+        log(f"Outer process error: {str(e)}")
+        run_status = "FAILED"
     finally:
-        if poster:
-            poster.close()
-        now = set_last_run()
-        log(f"Updated last run to: {now}")
+        # Complete tracker session
+        joined_count = sum(1 for item in tracker.breakdown if item["action"] == "join" and item["status"] == "SUCCESS")
+        summary_info = {
+            "groups_joined": joined_count,
+            "profile_posted": "Yes" if profile_posted else "No",
+            "successful_group_posts": successful,
+            "failed_group_posts": failed,
+        }
+        tracker.complete(status=run_status, summary=summary_info)
 
 if __name__ == "__main__":
     main() 

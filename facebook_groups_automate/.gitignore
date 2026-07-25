@@ -3,6 +3,8 @@ venv/
 .env
 Scripts/
 groups_config.json
+info.json
+report.json
 Lib/
 config.py
 __pycache__/
