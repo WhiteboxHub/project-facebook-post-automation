@@ -5,6 +5,9 @@ Scripts/
 groups_config.json
 info.json
 report.json
+cred.env
+info.json
+report.json
 Lib/
 config.py
 __pycache__/

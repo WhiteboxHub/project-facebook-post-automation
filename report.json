@@ -1,0 +1,1684 @@
+[
+  {
+    "timestamp": "2026-07-25 05:19:55",
+    "run_type": "Post Automation",
+    "status": "WARNINGS",
+    "duration": "10m 58s",
+    "summary": {
+      "groups_joined": 4,
+      "profile_posted": "Yes",
+      "successful_group_posts": 2,
+      "failed_group_posts": 1
+    },
+    "breakdown": [
+      {
+        "name": "Desis in Silicon Valley",
+        "url": "https://www.facebook.com/groups/desisinsiliconvalley",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Indians in Dublin, CA",
+        "url": "https://www.facebook.com/groups/182612782231333",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Bay Area Job Connection",
+        "url": "https://www.facebook.com/groups/346804125509759",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Fremont Ohio Job Postings, Help Wanted",
+        "url": "https://www.facebook.com/groups/1675574692658885",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Personal Profile",
+        "url": "https://www.facebook.com/me",
+        "action": "profile_post",
+        "status": "SUCCESS",
+        "notes": "Posted to profile successfully"
+      },
+      {
+        "name": "Fremont, California (CA) | Marketplace, Buy & Sell, Jobs & Services",
+        "url": "https://www.facebook.com/groups/fremontmarket",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Not a member of this group. Skipping post attempt."
+      },
+      {
+        "name": "Desis in the Bay Area",
+        "url": "https://www.facebook.com/groups/2538678109793925",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      },
+      {
+        "name": "Indians in Dublin, CA",
+        "url": "https://www.facebook.com/groups/182612782231333",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      }
+    ],
+    "logs": [
+      "[2026-07-25 05:19:55] Started execution session tracker for 'Post Automation'",
+      "[2026-07-25 05:19:55] Using local media file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 05:19:56] Navigating to Facebook...",
+      "[2026-07-25 05:20:02] Already logged in to Facebook using saved profile session.",
+      "[2026-07-25 05:20:02] Starting group auto-joining for keywords: ['bay area indians', 'Fremont jobs']",
+      "[2026-07-25 05:20:02] Searching for groups with keyword: 'bay area indians'",
+      "[2026-07-25 05:20:15] Found 50 potential groups to join for keyword 'bay area indians'",
+      "[2026-07-25 05:20:18] Clicked Join button for group: Desis in Silicon Valley",
+      "[2026-07-25 05:20:24] Successfully added group 'Desis in Silicon Valley' (https://www.facebook.com/groups/desisinsiliconvalley) to groups_config.json.",
+      "[2026-07-25 05:20:24] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 05:21:20] Clicked Join button for group: Indians in Dublin, CA",
+      "[2026-07-25 05:21:26] Successfully added group 'Indians in Dublin, CA' (https://www.facebook.com/groups/182612782231333) to groups_config.json.",
+      "[2026-07-25 05:21:26] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 05:22:22] Searching for groups with keyword: 'Fremont jobs'",
+      "[2026-07-25 05:22:36] Found 48 potential groups to join for keyword 'Fremont jobs'",
+      "[2026-07-25 05:22:38] Clicked Join button for group: Bay Area Job Connection",
+      "[2026-07-25 05:22:43] Successfully added group 'Bay Area Job Connection' (https://www.facebook.com/groups/346804125509759) to groups_config.json.",
+      "[2026-07-25 05:22:43] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 05:23:41] Clicked Join button for group: Fremont Ohio Job Postings, Help Wanted",
+      "[2026-07-25 05:23:47] Successfully added group 'Fremont Ohio Job Postings, Help Wanted' (https://www.facebook.com/groups/1675574692658885) to groups_config.json.",
+      "[2026-07-25 05:23:47] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 05:24:38] Completed auto-joining phase. Waiting 1min before posting...",
+      "[2026-07-25 05:25:32] Posting to personal profile page...",
+      "[2026-07-25 05:25:32] Navigating to personal profile page...",
+      "[2026-07-25 05:25:55] Typed post message successfully.",
+      "[2026-07-25 05:25:57] Attaching file to profile: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 05:25:57] Attached file to profile post.",
+      "[2026-07-25 05:26:08] Successfully posted to profile!",
+      "[2026-07-25 05:26:11] Successfully posted to profile. Waiting 1 minute before posting to groups...",
+      "[2026-07-25 05:27:09] Reloaded target groups from C:\\Users\\VISHNU VARDHAN REDDY\\OneDrive\\Desktop\\FB Automation\\project-facebook-post-automation\\facebook_groups_automate\\groups_config.json (Total groups: 18).",
+      "[2026-07-25 05:27:09] Selected 3 random groups to post to: ['Fremont, California (CA) | Marketplace, Buy & Sell, Jobs & Services', 'Desis in the Bay Area', 'Indians in Dublin, CA']",
+      "[2026-07-25 05:27:09] \nProcessing group: Fremont, California (CA) | Marketplace, Buy & Sell, Jobs & Services",
+      "[2026-07-25 05:27:09] Navigating to group: https://www.facebook.com/groups/fremontmarket",
+      "[2026-07-25 05:27:23] Failed to post to group https://www.facebook.com/groups/fremontmarket: Not a member of this group. Skipping post attempt.",
+      "[2026-07-25 05:27:23] Failed to process group Fremont, California (CA) | Marketplace, Buy & Sell, Jobs & Services: Not a member of this group. Skipping post attempt.",
+      "[2026-07-25 05:27:23] Waiting 20-30 Sec after failure...",
+      "[2026-07-25 05:27:44] \nProcessing group: Desis in the Bay Area",
+      "[2026-07-25 05:27:44] Navigating to group: https://www.facebook.com/groups/2538678109793925",
+      "[2026-07-25 05:28:07] Typed post message successfully.",
+      "[2026-07-25 05:28:09] Attaching file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 05:28:09] Attached image file to post.",
+      "[2026-07-25 05:28:20] Successfully posted to https://www.facebook.com/groups/2538678109793925",
+      "[2026-07-25 05:28:23] Waiting 1 min   before the next action to mimic human delay...",
+      "[2026-07-25 05:29:19] \nProcessing group: Indians in Dublin, CA",
+      "[2026-07-25 05:29:19] Navigating to group: https://www.facebook.com/groups/182612782231333",
+      "[2026-07-25 05:29:41] Typed post message successfully.",
+      "[2026-07-25 05:29:43] Attaching file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 05:29:43] Attached image file to post.",
+      "[2026-07-25 05:29:53] Successfully posted to https://www.facebook.com/groups/182612782231333",
+      "[2026-07-25 05:29:57] Waiting 1 min   before the next action to mimic human delay...",
+      "[2026-07-25 05:30:51] \nAutomation Summary:",
+      "[2026-07-25 05:30:51] Successfully posted to 2 groups",
+      "[2026-07-25 05:30:51] Failed to post to 1 groups",
+      "[2026-07-25 05:30:53] Browser closed successfully.",
+      "[2026-07-25 05:30:53] Updated last run to: 2026-07-25T05:30:53",
+      "[2026-07-25 05:30:53] Completed execution session 'Post Automation' in 10m 58s with status: WARNINGS"
+    ]
+  },
+  {
+    "timestamp": "2026-07-25 05:19:16",
+    "run_type": "Post Automation",
+    "status": "FAILED",
+    "duration": "14s",
+    "summary": {
+      "groups_joined": 0,
+      "profile_posted": "No",
+      "successful_group_posts": 0,
+      "failed_group_posts": 0
+    },
+    "breakdown": [],
+    "logs": [
+      "[2026-07-25 05:19:16] Started execution session tracker for 'Post Automation'",
+      "[2026-07-25 05:19:16] Using local media file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 05:19:18] Navigating to Facebook...",
+      "[2026-07-25 05:19:27] Successfully logged in.",
+      "[2026-07-25 05:19:27] Starting group auto-joining for keywords: ['bay area indians', 'Fremont jobs']",
+      "[2026-07-25 05:19:27] Searching for groups with keyword: 'bay area indians'",
+      "[2026-07-25 05:19:29] An error occurred during automation: Message: unknown error: net::ERR_NAME_NOT_RESOLVED\n  (Session info: chrome=150.0.7871.182)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b5594d]\n\tchromedriver!(No symbol) [0x7ff6a3b52709]\n\tchromedriver!(No symbol) [0x7ff6a3b42a91]\n\tchromedriver!(No symbol) [0x7ff6a3b448ff]\n\tchromedriver!(No symbol) [0x7ff6a3b43033]\n\tchromedriver!(No symbol) [0x7ff6a3b427fb]\n\tchromedriver!(No symbol) [0x7ff6a3b424b1]\n\tchromedriver!(No symbol) [0x7ff6a3b40167]\n\tchromedriver!(No symbol) [0x7ff6a3b408e2]\n\tchromedriver!(No symbol) [0x7ff6a3b59bf6]\n\tchromedriver!(No symbol) [0x7ff6a3bfee24]\n\tchromedriver!(No symbol) [0x7ff6a3bd91ca]\n\tchromedriver!(No symbol) [0x7ff6a3bfe01b]\n\tchromedriver!(No symbol) [0x7ff6a3ba2e6c]\n\tchromedriver!(No symbol) [0x7ff6a3ba3d93]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff6a3fed9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n",
+      "[2026-07-25 05:19:31] Browser closed successfully.",
+      "[2026-07-25 05:19:31] Updated last run to: 2026-07-25T05:19:31",
+      "[2026-07-25 05:19:31] Completed execution session 'Post Automation' in 14s with status: FAILED"
+    ]
+  },
+  {
+    "timestamp": "2026-07-25 05:04:33",
+    "run_type": "Post Automation",
+    "status": "WARNINGS",
+    "duration": "11m 8s",
+    "summary": {
+      "groups_joined": 4,
+      "profile_posted": "Yes",
+      "successful_group_posts": 2,
+      "failed_group_posts": 1
+    },
+    "breakdown": [
+      {
+        "name": "San Jose Bay Area Indians",
+        "url": "https://www.facebook.com/groups/925629194170013",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "indians in California",
+        "url": "https://www.facebook.com/groups/1113080946827337",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "odds jobs Fremont ne",
+        "url": "https://www.facebook.com/groups/829448801477741",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Fremont, CA Jobs Hiring",
+        "url": "https://www.facebook.com/groups/fremontjobscalifornia",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Personal Profile",
+        "url": "https://www.facebook.com/me",
+        "action": "profile_post",
+        "status": "SUCCESS",
+        "notes": "Posted to profile successfully"
+      },
+      {
+        "name": "Handyman Contractor Services Jobs San Francisco San Jose Berkeley Bay Area",
+        "url": "https://www.facebook.com/groups/handymancontractorservicesjobssanfranciscosa",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      },
+      {
+        "name": "Jobs in Stockton California",
+        "url": "https://www.facebook.com/groups/898302424739669",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Not a member of this group. Skipping post attempt."
+      },
+      {
+        "name": "Indians in the Bay Area",
+        "url": "https://www.facebook.com/groups/1022672885207252",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      }
+    ],
+    "logs": [
+      "[2026-07-25 05:04:33] Started execution session tracker for 'Post Automation'",
+      "[2026-07-25 05:04:33] Using local media file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 05:04:35] Navigating to Facebook...",
+      "[2026-07-25 05:04:52] Successfully logged in.",
+      "[2026-07-25 05:04:52] Starting group auto-joining for keywords: ['bay area indians', 'Fremont jobs']",
+      "[2026-07-25 05:04:52] Searching for groups with keyword: 'bay area indians'",
+      "[2026-07-25 05:05:06] Found 50 potential groups to join for keyword 'bay area indians'",
+      "[2026-07-25 05:05:09] Clicked Join button for group: San Jose Bay Area Indians",
+      "[2026-07-25 05:05:13] Group 'San Jose Bay Area Indians' (https://www.facebook.com/groups/925629194170013) is already in groups_config.json.",
+      "[2026-07-25 05:05:13] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 05:06:11] Clicked Join button for group: indians in California",
+      "[2026-07-25 05:06:17] Group 'indians in California' (https://www.facebook.com/groups/1113080946827337) is already in groups_config.json.",
+      "[2026-07-25 05:06:17] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 05:07:13] Searching for groups with keyword: 'Fremont jobs'",
+      "[2026-07-25 05:07:28] Found 42 potential groups to join for keyword 'Fremont jobs'",
+      "[2026-07-25 05:07:30] Clicked Join button for group: odds jobs Fremont ne",
+      "[2026-07-25 05:07:35] Group 'odds jobs Fremont ne' (https://www.facebook.com/groups/829448801477741) is already in groups_config.json.",
+      "[2026-07-25 05:07:35] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 05:08:35] Clicked Join button for group: Fremont, CA Jobs Hiring",
+      "[2026-07-25 05:08:40] Successfully added group 'Fremont, CA Jobs Hiring' (https://www.facebook.com/groups/fremontjobscalifornia) to groups_config.json.",
+      "[2026-07-25 05:08:40] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 05:09:33] Completed auto-joining phase. Waiting 1min before posting...",
+      "[2026-07-25 05:10:29] Posting to personal profile page...",
+      "[2026-07-25 05:10:29] Navigating to personal profile page...",
+      "[2026-07-25 05:10:51] Typed post message successfully.",
+      "[2026-07-25 05:10:54] Attaching file to profile: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 05:10:54] Attached file to profile post.",
+      "[2026-07-25 05:11:06] Successfully posted to profile!",
+      "[2026-07-25 05:11:10] Successfully posted to profile. Waiting 1 minute before posting to groups...",
+      "[2026-07-25 05:12:01] Reloaded target groups from C:\\Users\\VISHNU VARDHAN REDDY\\OneDrive\\Desktop\\FB Automation\\project-facebook-post-automation\\facebook_groups_automate\\groups_config.json (Total groups: 14).",
+      "[2026-07-25 05:12:01] Selected 3 random groups to post to: ['Handyman Contractor Services Jobs San Francisco San Jose Berkeley Bay Area', 'Jobs in Stockton California', 'Indians in the Bay Area']",
+      "[2026-07-25 05:12:01] \nProcessing group: Handyman Contractor Services Jobs San Francisco San Jose Berkeley Bay Area",
+      "[2026-07-25 05:12:01] Navigating to group: https://www.facebook.com/groups/handymancontractorservicesjobssanfranciscosa",
+      "[2026-07-25 05:12:21] Typed post message successfully.",
+      "[2026-07-25 05:12:23] Attaching file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 05:12:24] Attached image file to post.",
+      "[2026-07-25 05:12:34] Successfully posted to https://www.facebook.com/groups/handymancontractorservicesjobssanfranciscosa",
+      "[2026-07-25 05:12:37] Waiting 1 min   before the next action to mimic human delay...",
+      "[2026-07-25 05:13:31] \nProcessing group: Jobs in Stockton California",
+      "[2026-07-25 05:13:31] Navigating to group: https://www.facebook.com/groups/898302424739669",
+      "[2026-07-25 05:13:44] Failed to post to group https://www.facebook.com/groups/898302424739669: Not a member of this group. Skipping post attempt.",
+      "[2026-07-25 05:13:44] Failed to process group Jobs in Stockton California: Not a member of this group. Skipping post attempt.",
+      "[2026-07-25 05:13:44] Waiting 20-30 Sec after failure...",
+      "[2026-07-25 05:14:07] \nProcessing group: Indians in the Bay Area",
+      "[2026-07-25 05:14:07] Navigating to group: https://www.facebook.com/groups/1022672885207252",
+      "[2026-07-25 05:14:30] Typed post message successfully.",
+      "[2026-07-25 05:14:33] Attaching file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 05:14:33] Attached image file to post.",
+      "[2026-07-25 05:14:43] Successfully posted to https://www.facebook.com/groups/1022672885207252",
+      "[2026-07-25 05:14:47] Waiting 1 min   before the next action to mimic human delay...",
+      "[2026-07-25 05:15:40] \nAutomation Summary:",
+      "[2026-07-25 05:15:40] Successfully posted to 2 groups",
+      "[2026-07-25 05:15:40] Failed to post to 1 groups",
+      "[2026-07-25 05:15:42] Browser closed successfully.",
+      "[2026-07-25 05:15:42] Updated last run to: 2026-07-25T05:15:42",
+      "[2026-07-25 05:15:42] Completed execution session 'Post Automation' in 11m 8s with status: WARNINGS"
+    ]
+  },
+  {
+    "timestamp": "2026-07-25 04:51:22",
+    "run_type": "Post Automation",
+    "status": "FAILED",
+    "duration": "10m 8s",
+    "summary": {
+      "groups_joined": 4,
+      "profile_posted": "No",
+      "successful_group_posts": 0,
+      "failed_group_posts": 0
+    },
+    "breakdown": [
+      {
+        "name": "Desis in the Bay Area",
+        "url": "https://www.facebook.com/groups/2538678109793925",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Desis in the Bay Area",
+        "url": "https://www.facebook.com/groups/desisinthebayarea",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Now Hiring in Fremont",
+        "url": "https://www.facebook.com/groups/3806981259402387",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Stockton jobs",
+        "url": "https://www.facebook.com/groups/502878016552565",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Personal Profile",
+        "url": "https://www.facebook.com/me",
+        "action": "profile_post",
+        "status": "FAILED",
+        "notes": "Browser window was closed or session lost"
+      }
+    ],
+    "logs": [
+      "[2026-07-25 04:51:22] Started execution session tracker for 'Post Automation'",
+      "[2026-07-25 04:51:22] Using local media file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 04:51:23] Navigating to Facebook...",
+      "[2026-07-25 04:51:31] Filling email: anrt49@gmail.com",
+      "[2026-07-25 04:51:35] Filling password...",
+      "[2026-07-25 04:51:38] Clicking login button...",
+      "[2026-07-25 04:51:44] Successfully logged in to Facebook.",
+      "[2026-07-25 04:51:47] Starting group auto-joining for keywords: ['bay area indians', 'Fremont jobs']",
+      "[2026-07-25 04:51:47] Searching for groups with keyword: 'bay area indians'",
+      "[2026-07-25 04:52:01] Found 50 potential groups to join for keyword 'bay area indians'",
+      "[2026-07-25 04:52:04] Clicked Join button for group: Desis in the Bay Area",
+      "[2026-07-25 04:52:10] Successfully added group 'Desis in the Bay Area' (https://www.facebook.com/groups/2538678109793925) to groups_config.json.",
+      "[2026-07-25 04:52:10] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 04:53:10] Clicked Join button for group: Desis in the Bay Area",
+      "[2026-07-25 04:53:15] Successfully added group 'Desis in the Bay Area' (https://www.facebook.com/groups/desisinthebayarea) to groups_config.json.",
+      "[2026-07-25 04:53:15] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 04:54:13] Searching for groups with keyword: 'Fremont jobs'",
+      "[2026-07-25 04:54:25] Found 46 potential groups to join for keyword 'Fremont jobs'",
+      "[2026-07-25 04:54:27] Clicked Join button for group: Now Hiring in Fremont",
+      "[2026-07-25 04:54:32] Successfully added group 'Now Hiring in Fremont' (https://www.facebook.com/groups/3806981259402387) to groups_config.json.",
+      "[2026-07-25 04:54:32] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 04:55:34] Clicked Join button for group: Stockton jobs",
+      "[2026-07-25 04:55:40] Group 'Stockton jobs' (https://www.facebook.com/groups/502878016552565) is already in groups_config.json.",
+      "[2026-07-25 04:55:40] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 04:56:32] Completed auto-joining phase. Waiting 1min before posting...",
+      "[2026-07-25 05:01:28] Browser window was closed or session lost. Skipping profile post.",
+      "[2026-07-25 05:01:31] Browser closed successfully.",
+      "[2026-07-25 05:01:31] Updated last run to: 2026-07-25T05:01:31",
+      "[2026-07-25 05:01:31] Completed execution session 'Post Automation' in 10m 8s with status: FAILED"
+    ]
+  },
+  {
+    "timestamp": "2026-07-25 04:46:42",
+    "run_type": "Post Automation",
+    "status": "WARNINGS",
+    "duration": "0s",
+    "summary": {
+      "groups_joined": 0,
+      "profile_posted": "No",
+      "successful_group_posts": 2,
+      "failed_group_posts": 1
+    },
+    "breakdown": [
+      {
+        "name": "Indians in Bay Area",
+        "url": "https://www.facebook.com/groups/267713531651071",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      },
+      {
+        "name": "Indians in Dublin, CA",
+        "url": "https://www.facebook.com/groups/182612782231333",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Button click timeout"
+      },
+      {
+        "name": "BAY AREA DESI Corner",
+        "url": "https://www.facebook.com/groups/531019197100658",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      }
+    ],
+    "logs": [
+      "[2026-07-25 04:46:42] Started execution session tracker for 'Post Automation'",
+      "[2026-07-25 04:46:42] Completed execution session 'Post Automation' in 0s with status: WARNINGS"
+    ]
+  },
+  {
+    "timestamp": "2026-07-25 04:44:09",
+    "run_type": "Post Automation",
+    "status": "WARNINGS",
+    "duration": "0s",
+    "summary": {
+      "groups_joined": 0,
+      "profile_posted": "No",
+      "successful_group_posts": 2,
+      "failed_group_posts": 1
+    },
+    "breakdown": [
+      {
+        "name": "Indians in Bay Area",
+        "url": "https://www.facebook.com/groups/267713531651071",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      },
+      {
+        "name": "Indians in Dublin, CA",
+        "url": "https://www.facebook.com/groups/182612782231333",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Button click timeout"
+      },
+      {
+        "name": "BAY AREA DESI Corner",
+        "url": "https://www.facebook.com/groups/531019197100658",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      }
+    ],
+    "logs": [
+      "[2026-07-25 04:44:09] Started execution session tracker for 'Post Automation'",
+      "[2026-07-25 04:44:09] Completed execution session 'Post Automation' in 0s with status: WARNINGS"
+    ]
+  },
+  {
+    "timestamp": "2026-07-25 04:08:43",
+    "run_type": "Post Automation",
+    "status": "WARNINGS",
+    "duration": "7m 26s",
+    "summary": {
+      "groups_joined": 4,
+      "profile_posted": "No",
+      "successful_group_posts": 0,
+      "failed_group_posts": 3
+    },
+    "breakdown": [
+      {
+        "name": "Indians in the Bay Area",
+        "url": "https://www.facebook.com/groups/1022672885207252",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Bay Area Indians Group",
+        "url": "https://www.facebook.com/groups/bayareaindiansgroup",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Handyman Contractor Services Jobs San Francisco San Jose Berkeley Bay Area",
+        "url": "https://www.facebook.com/groups/handymancontractorservicesjobssanfranciscosa",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Jobs/Gigs In Bay Area",
+        "url": "https://www.facebook.com/groups/jobsinbayarea",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Personal Profile",
+        "url": "https://www.facebook.com/me",
+        "action": "profile_post",
+        "status": "FAILED",
+        "notes": "Message: invalid session id: session deleted as the browser has closed the connection\nfrom disconnected: not connected to DevTools\n  (Session info: chrome=150.0.7871.182); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b5594d]\n\tchromedriver!(No symbol) [0x7ff6a3b41102]\n\tchromedriver!(No symbol) [0x7ff6a3b6704c]\n\tchromedriver!(No symbol) [0x7ff6a3be0790]\n\tchromedriver!(No symbol) [0x7ff6a3bfd902]\n\tchromedriver!(No symbol) [0x7ff6a3ba2e6c]\n\tchromedriver!(No symbol) [0x7ff6a3ba3d93]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff6a3fed9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n"
+      },
+      {
+        "name": "odds jobs Fremont ne",
+        "url": "https://www.facebook.com/groups/829448801477741",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b55736]\n\tchromedriver!(No symbol) [0x7ff6a3ba1ed6]\n\tchromedriver!(No symbol) [0x7ff6a3bd90d2]\n\tchromedriver!(No symbol) [0x7ff6a3bd2ef2]\n\tchromedriver!(No symbol) [0x7ff6a3bd26b2]\n\tchromedriver!(No symbol) [0x7ff6a3b1de1b]\n\tchromedriver!(No symbol) [0x7ff6a3b1e472]\n\tchromedriver!(No symbol) [0x7ff6a3b1ea35]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!(No symbol) [0x7ff6a3b1d39c]\n\tchromedriver!GetHandleVerifier [0x7ff6a47c3d88+7d8608]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n"
+      },
+      {
+        "name": "Jobs/Gigs In Bay Area",
+        "url": "https://www.facebook.com/groups/jobsinbayarea",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b55736]\n\tchromedriver!(No symbol) [0x7ff6a3ba1ed6]\n\tchromedriver!(No symbol) [0x7ff6a3bd90d2]\n\tchromedriver!(No symbol) [0x7ff6a3bd2ef2]\n\tchromedriver!(No symbol) [0x7ff6a3bd26b2]\n\tchromedriver!(No symbol) [0x7ff6a3b1de1b]\n\tchromedriver!(No symbol) [0x7ff6a3b1e472]\n\tchromedriver!(No symbol) [0x7ff6a3b1ea35]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!(No symbol) [0x7ff6a3b1d39c]\n\tchromedriver!GetHandleVerifier [0x7ff6a47c3d88+7d8608]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n"
+      },
+      {
+        "name": "Indians in the Bay Area",
+        "url": "https://www.facebook.com/groups/1022672885207252",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b55736]\n\tchromedriver!(No symbol) [0x7ff6a3ba1ed6]\n\tchromedriver!(No symbol) [0x7ff6a3bd90d2]\n\tchromedriver!(No symbol) [0x7ff6a3bd2ef2]\n\tchromedriver!(No symbol) [0x7ff6a3bd26b2]\n\tchromedriver!(No symbol) [0x7ff6a3b1de1b]\n\tchromedriver!(No symbol) [0x7ff6a3b1e472]\n\tchromedriver!(No symbol) [0x7ff6a3b1ea35]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!(No symbol) [0x7ff6a3b1d39c]\n\tchromedriver!GetHandleVerifier [0x7ff6a47c3d88+7d8608]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n"
+      }
+    ],
+    "logs": [
+      "[2026-07-25 04:08:43] Started execution session tracker for 'Post Automation'",
+      "[2026-07-25 04:08:43] Using local media file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 04:08:43] Configured Facebook email changed. Clearing persistent Chrome profile to switch accounts...",
+      "[2026-07-25 04:08:48] Navigating to Facebook...",
+      "[2026-07-25 04:08:55] Filling email: anrt49@gmail.com",
+      "[2026-07-25 04:08:59] Filling password...",
+      "[2026-07-25 04:09:01] Clicking login button...",
+      "[2026-07-25 04:09:08] Successfully logged in to Facebook.",
+      "[2026-07-25 04:09:12] Starting group auto-joining for keywords: ['bay area indians', 'Fremont jobs']",
+      "[2026-07-25 04:09:12] Searching for groups with keyword: 'bay area indians'",
+      "[2026-07-25 04:09:24] Found 50 potential groups to join for keyword 'bay area indians'",
+      "[2026-07-25 04:09:27] Clicked Join button for group: Indians in the Bay Area",
+      "[2026-07-25 04:09:33] Group 'Indians in the Bay Area' (https://www.facebook.com/groups/1022672885207252) is already in groups_config.json.",
+      "[2026-07-25 04:09:33] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 04:10:31] Clicked Join button for group: Bay Area Indians Group",
+      "[2026-07-25 04:10:38] Group 'Bay Area Indians Group' (https://www.facebook.com/groups/bayareaindiansgroup) is already in groups_config.json.",
+      "[2026-07-25 04:10:38] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 04:11:35] Searching for groups with keyword: 'Fremont jobs'",
+      "[2026-07-25 04:11:50] Found 50 potential groups to join for keyword 'Fremont jobs'",
+      "[2026-07-25 04:11:53] Clicked Join button for group: Handyman Contractor Services Jobs San Francisco San Jose Berkeley Bay Area",
+      "[2026-07-25 04:11:59] Successfully added group 'Handyman Contractor Services Jobs San Francisco San Jose Berkeley Bay Area' (https://www.facebook.com/groups/handymancontractorservicesjobssanfranciscosa) to groups_config.json.",
+      "[2026-07-25 04:11:59] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 04:12:53] Clicked Join button for group: Jobs/Gigs In Bay Area",
+      "[2026-07-25 04:12:58] Successfully added group 'Jobs/Gigs In Bay Area' (https://www.facebook.com/groups/jobsinbayarea) to groups_config.json.",
+      "[2026-07-25 04:12:58] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 04:13:51] Completed auto-joining phase. Waiting 1min before posting...",
+      "[2026-07-25 04:14:46] Posting to personal profile page...",
+      "[2026-07-25 04:14:46] Navigating to personal profile page...",
+      "[2026-07-25 04:14:46] Failed to post to profile: Message: invalid session id: session deleted as the browser has closed the connection\nfrom disconnected: not connected to DevTools\n  (Session info: chrome=150.0.7871.182); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b5594d]\n\tchromedriver!(No symbol) [0x7ff6a3b41102]\n\tchromedriver!(No symbol) [0x7ff6a3b6704c]\n\tchromedriver!(No symbol) [0x7ff6a3be0790]\n\tchromedriver!(No symbol) [0x7ff6a3bfd902]\n\tchromedriver!(No symbol) [0x7ff6a3ba2e6c]\n\tchromedriver!(No symbol) [0x7ff6a3ba3d93]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff6a3fed9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n",
+      "[2026-07-25 04:14:46] Failed to post to profile: Message: invalid session id: session deleted as the browser has closed the connection\nfrom disconnected: not connected to DevTools\n  (Session info: chrome=150.0.7871.182); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b5594d]\n\tchromedriver!(No symbol) [0x7ff6a3b41102]\n\tchromedriver!(No symbol) [0x7ff6a3b6704c]\n\tchromedriver!(No symbol) [0x7ff6a3be0790]\n\tchromedriver!(No symbol) [0x7ff6a3bfd902]\n\tchromedriver!(No symbol) [0x7ff6a3ba2e6c]\n\tchromedriver!(No symbol) [0x7ff6a3ba3d93]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff6a3fed9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n",
+      "[2026-07-25 04:14:46] Reloaded target groups from C:\\Users\\VISHNU VARDHAN REDDY\\OneDrive\\Desktop\\FB Automation\\project-facebook-post-automation\\facebook_groups_automate\\groups_config.json (Total groups: 10).",
+      "[2026-07-25 04:14:46] Selected 3 random groups to post to: ['odds jobs Fremont ne', 'Jobs/Gigs In Bay Area', 'Indians in the Bay Area']",
+      "[2026-07-25 04:14:46] \nProcessing group: odds jobs Fremont ne",
+      "[2026-07-25 04:14:46] Navigating to group: https://www.facebook.com/groups/829448801477741",
+      "[2026-07-25 04:14:46] Failed to post to group https://www.facebook.com/groups/829448801477741: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b55736]\n\tchromedriver!(No symbol) [0x7ff6a3ba1ed6]\n\tchromedriver!(No symbol) [0x7ff6a3bd90d2]\n\tchromedriver!(No symbol) [0x7ff6a3bd2ef2]\n\tchromedriver!(No symbol) [0x7ff6a3bd26b2]\n\tchromedriver!(No symbol) [0x7ff6a3b1de1b]\n\tchromedriver!(No symbol) [0x7ff6a3b1e472]\n\tchromedriver!(No symbol) [0x7ff6a3b1ea35]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!(No symbol) [0x7ff6a3b1d39c]\n\tchromedriver!GetHandleVerifier [0x7ff6a47c3d88+7d8608]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n",
+      "[2026-07-25 04:14:46] Failed to process group odds jobs Fremont ne: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b55736]\n\tchromedriver!(No symbol) [0x7ff6a3ba1ed6]\n\tchromedriver!(No symbol) [0x7ff6a3bd90d2]\n\tchromedriver!(No symbol) [0x7ff6a3bd2ef2]\n\tchromedriver!(No symbol) [0x7ff6a3bd26b2]\n\tchromedriver!(No symbol) [0x7ff6a3b1de1b]\n\tchromedriver!(No symbol) [0x7ff6a3b1e472]\n\tchromedriver!(No symbol) [0x7ff6a3b1ea35]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!(No symbol) [0x7ff6a3b1d39c]\n\tchromedriver!GetHandleVerifier [0x7ff6a47c3d88+7d8608]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n",
+      "[2026-07-25 04:14:46] Waiting 20-30 Sec after failure...",
+      "[2026-07-25 04:15:15] \nProcessing group: Jobs/Gigs In Bay Area",
+      "[2026-07-25 04:15:15] Navigating to group: https://www.facebook.com/groups/jobsinbayarea",
+      "[2026-07-25 04:15:15] Failed to post to group https://www.facebook.com/groups/jobsinbayarea: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b55736]\n\tchromedriver!(No symbol) [0x7ff6a3ba1ed6]\n\tchromedriver!(No symbol) [0x7ff6a3bd90d2]\n\tchromedriver!(No symbol) [0x7ff6a3bd2ef2]\n\tchromedriver!(No symbol) [0x7ff6a3bd26b2]\n\tchromedriver!(No symbol) [0x7ff6a3b1de1b]\n\tchromedriver!(No symbol) [0x7ff6a3b1e472]\n\tchromedriver!(No symbol) [0x7ff6a3b1ea35]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!(No symbol) [0x7ff6a3b1d39c]\n\tchromedriver!GetHandleVerifier [0x7ff6a47c3d88+7d8608]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n",
+      "[2026-07-25 04:15:15] Failed to process group Jobs/Gigs In Bay Area: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b55736]\n\tchromedriver!(No symbol) [0x7ff6a3ba1ed6]\n\tchromedriver!(No symbol) [0x7ff6a3bd90d2]\n\tchromedriver!(No symbol) [0x7ff6a3bd2ef2]\n\tchromedriver!(No symbol) [0x7ff6a3bd26b2]\n\tchromedriver!(No symbol) [0x7ff6a3b1de1b]\n\tchromedriver!(No symbol) [0x7ff6a3b1e472]\n\tchromedriver!(No symbol) [0x7ff6a3b1ea35]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!(No symbol) [0x7ff6a3b1d39c]\n\tchromedriver!GetHandleVerifier [0x7ff6a47c3d88+7d8608]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n",
+      "[2026-07-25 04:15:15] Waiting 20-30 Sec after failure...",
+      "[2026-07-25 04:15:40] \nProcessing group: Indians in the Bay Area",
+      "[2026-07-25 04:15:40] Navigating to group: https://www.facebook.com/groups/1022672885207252",
+      "[2026-07-25 04:15:40] Failed to post to group https://www.facebook.com/groups/1022672885207252: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b55736]\n\tchromedriver!(No symbol) [0x7ff6a3ba1ed6]\n\tchromedriver!(No symbol) [0x7ff6a3bd90d2]\n\tchromedriver!(No symbol) [0x7ff6a3bd2ef2]\n\tchromedriver!(No symbol) [0x7ff6a3bd26b2]\n\tchromedriver!(No symbol) [0x7ff6a3b1de1b]\n\tchromedriver!(No symbol) [0x7ff6a3b1e472]\n\tchromedriver!(No symbol) [0x7ff6a3b1ea35]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!(No symbol) [0x7ff6a3b1d39c]\n\tchromedriver!GetHandleVerifier [0x7ff6a47c3d88+7d8608]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n",
+      "[2026-07-25 04:15:40] Failed to process group Indians in the Bay Area: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b55736]\n\tchromedriver!(No symbol) [0x7ff6a3ba1ed6]\n\tchromedriver!(No symbol) [0x7ff6a3bd90d2]\n\tchromedriver!(No symbol) [0x7ff6a3bd2ef2]\n\tchromedriver!(No symbol) [0x7ff6a3bd26b2]\n\tchromedriver!(No symbol) [0x7ff6a3b1de1b]\n\tchromedriver!(No symbol) [0x7ff6a3b1e472]\n\tchromedriver!(No symbol) [0x7ff6a3b1ea35]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!(No symbol) [0x7ff6a3b1d39c]\n\tchromedriver!GetHandleVerifier [0x7ff6a47c3d88+7d8608]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n",
+      "[2026-07-25 04:15:40] Waiting 20-30 Sec after failure...",
+      "[2026-07-25 04:16:08] \nAutomation Summary:",
+      "[2026-07-25 04:16:08] Successfully posted to 0 groups",
+      "[2026-07-25 04:16:08] Failed to post to 3 groups",
+      "[2026-07-25 04:16:10] Browser closed successfully.",
+      "[2026-07-25 04:16:10] Updated last run to: 2026-07-25T04:16:10",
+      "[2026-07-25 04:16:10] Completed execution session 'Post Automation' in 7m 26s with status: WARNINGS"
+    ]
+  },
+  {
+    "timestamp": "2026-07-25 04:08:19",
+    "run_type": "Post Automation",
+    "status": "WARNINGS",
+    "duration": "0s",
+    "summary": {
+      "groups_joined": 0,
+      "profile_posted": "No",
+      "successful_group_posts": 2,
+      "failed_group_posts": 1
+    },
+    "breakdown": [
+      {
+        "name": "Indians in Bay Area",
+        "url": "https://www.facebook.com/groups/267713531651071",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      },
+      {
+        "name": "Indians in Dublin, CA",
+        "url": "https://www.facebook.com/groups/182612782231333",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Button click timeout"
+      },
+      {
+        "name": "BAY AREA DESI Corner",
+        "url": "https://www.facebook.com/groups/531019197100658",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      }
+    ],
+    "logs": [
+      "[2026-07-25 04:08:19] Started execution session tracker for 'Post Automation'",
+      "[2026-07-25 04:08:19] Completed execution session 'Post Automation' in 0s with status: WARNINGS"
+    ]
+  },
+  {
+    "timestamp": "2026-07-25 04:00:14",
+    "run_type": "Post Automation",
+    "status": "WARNINGS",
+    "duration": "7m 31s",
+    "summary": {
+      "groups_joined": 4,
+      "profile_posted": "No",
+      "successful_group_posts": 0,
+      "failed_group_posts": 3
+    },
+    "breakdown": [
+      {
+        "name": "San Jose Bay Area Indians",
+        "url": "https://www.facebook.com/groups/925629194170013",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "indians in California",
+        "url": "https://www.facebook.com/groups/1113080946827337",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Stockton jobs",
+        "url": "https://www.facebook.com/groups/502878016552565",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Jobs in Stockton California",
+        "url": "https://www.facebook.com/groups/898302424739669",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Personal Profile",
+        "url": "https://www.facebook.com/me",
+        "action": "profile_post",
+        "status": "FAILED",
+        "notes": "Failed to find or type in textbox: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.182)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b5594d]\n\tchromedriver!(No symbol) [0x7ff6a3b2c792]\n\tchromedriver!(No symbol) [0x7ff6a3be0536]\n\tchromedriver!(No symbol) [0x7ff6a3bfd902]\n\tchromedriver!(No symbol) [0x7ff6a3ba2e6c]\n\tchromedriver!(No symbol) [0x7ff6a3ba3d93]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff6a3fed9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n"
+      },
+      {
+        "name": "Stockton jobs",
+        "url": "https://www.facebook.com/groups/502878016552565",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.182)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b5594d]\n\tchromedriver!(No symbol) [0x7ff6a3b2c792]\n\tchromedriver!(No symbol) [0x7ff6a3be0536]\n\tchromedriver!(No symbol) [0x7ff6a3bfd902]\n\tchromedriver!(No symbol) [0x7ff6a3ba2e6c]\n\tchromedriver!(No symbol) [0x7ff6a3ba3d93]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff6a3fed9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n"
+      },
+      {
+        "name": "Bay Area Indians Group",
+        "url": "https://www.facebook.com/groups/bayareaindiansgroup",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.182)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b5594d]\n\tchromedriver!(No symbol) [0x7ff6a3b2c792]\n\tchromedriver!(No symbol) [0x7ff6a3be0536]\n\tchromedriver!(No symbol) [0x7ff6a3bfd902]\n\tchromedriver!(No symbol) [0x7ff6a3ba2e6c]\n\tchromedriver!(No symbol) [0x7ff6a3ba3d93]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff6a3fed9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n"
+      },
+      {
+        "name": "San Jose Bay Area Indians",
+        "url": "https://www.facebook.com/groups/925629194170013",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.182)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b5594d]\n\tchromedriver!(No symbol) [0x7ff6a3b2c792]\n\tchromedriver!(No symbol) [0x7ff6a3be0536]\n\tchromedriver!(No symbol) [0x7ff6a3bfd902]\n\tchromedriver!(No symbol) [0x7ff6a3ba2e6c]\n\tchromedriver!(No symbol) [0x7ff6a3ba3d93]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff6a3fed9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n"
+      }
+    ],
+    "logs": [
+      "[2026-07-25 04:00:14] Started execution session tracker for 'Post Automation'",
+      "[2026-07-25 04:00:14] Using local media file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 04:00:17] Navigating to Facebook...",
+      "[2026-07-25 04:00:27] Already logged in to Facebook using saved profile session.",
+      "[2026-07-25 04:00:27] Starting group auto-joining for keywords: ['bay area indians', 'Fremont jobs']",
+      "[2026-07-25 04:00:27] Searching for groups with keyword: 'bay area indians'",
+      "[2026-07-25 04:00:44] Found 50 potential groups to join for keyword 'bay area indians'",
+      "[2026-07-25 04:00:46] Clicked Join button for group: San Jose Bay Area Indians",
+      "[2026-07-25 04:00:51] Successfully added group 'San Jose Bay Area Indians' (https://www.facebook.com/groups/925629194170013) to groups_config.json.",
+      "[2026-07-25 04:00:51] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 04:01:50] Clicked Join button for group: indians in California",
+      "[2026-07-25 04:01:56] Successfully added group 'indians in California' (https://www.facebook.com/groups/1113080946827337) to groups_config.json.",
+      "[2026-07-25 04:01:56] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 04:02:50] Searching for groups with keyword: 'Fremont jobs'",
+      "[2026-07-25 04:03:04] Found 52 potential groups to join for keyword 'Fremont jobs'",
+      "[2026-07-25 04:03:07] Clicked Join button for group: Stockton jobs",
+      "[2026-07-25 04:03:13] Successfully added group 'Stockton jobs' (https://www.facebook.com/groups/502878016552565) to groups_config.json.",
+      "[2026-07-25 04:03:13] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 04:04:13] Clicked Join button for group: Jobs in Stockton California",
+      "[2026-07-25 04:04:19] Successfully added group 'Jobs in Stockton California' (https://www.facebook.com/groups/898302424739669) to groups_config.json.",
+      "[2026-07-25 04:04:19] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 04:05:12] Completed auto-joining phase. Waiting 1min before posting...",
+      "[2026-07-25 04:06:05] Posting to personal profile page...",
+      "[2026-07-25 04:06:05] Navigating to personal profile page...",
+      "[2026-07-25 04:06:26] Failed to post to profile: Failed to find or type in textbox: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.182)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b5594d]\n\tchromedriver!(No symbol) [0x7ff6a3b2c792]\n\tchromedriver!(No symbol) [0x7ff6a3be0536]\n\tchromedriver!(No symbol) [0x7ff6a3bfd902]\n\tchromedriver!(No symbol) [0x7ff6a3ba2e6c]\n\tchromedriver!(No symbol) [0x7ff6a3ba3d93]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff6a3fed9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n",
+      "[2026-07-25 04:06:26] Failed to post to profile: Failed to find or type in textbox: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.182)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b5594d]\n\tchromedriver!(No symbol) [0x7ff6a3b2c792]\n\tchromedriver!(No symbol) [0x7ff6a3be0536]\n\tchromedriver!(No symbol) [0x7ff6a3bfd902]\n\tchromedriver!(No symbol) [0x7ff6a3ba2e6c]\n\tchromedriver!(No symbol) [0x7ff6a3ba3d93]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff6a3fed9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n",
+      "[2026-07-25 04:06:26] Reloaded target groups from C:\\Users\\VISHNU VARDHAN REDDY\\OneDrive\\Desktop\\FB Automation\\project-facebook-post-automation\\facebook_groups_automate\\groups_config.json (Total groups: 8).",
+      "[2026-07-25 04:06:26] Selected 3 random groups to post to: ['Stockton jobs', 'Bay Area Indians Group', 'San Jose Bay Area Indians']",
+      "[2026-07-25 04:06:26] \nProcessing group: Stockton jobs",
+      "[2026-07-25 04:06:26] Navigating to group: https://www.facebook.com/groups/502878016552565",
+      "[2026-07-25 04:06:26] Failed to post to group https://www.facebook.com/groups/502878016552565: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.182)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b5594d]\n\tchromedriver!(No symbol) [0x7ff6a3b2c792]\n\tchromedriver!(No symbol) [0x7ff6a3be0536]\n\tchromedriver!(No symbol) [0x7ff6a3bfd902]\n\tchromedriver!(No symbol) [0x7ff6a3ba2e6c]\n\tchromedriver!(No symbol) [0x7ff6a3ba3d93]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff6a3fed9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n",
+      "[2026-07-25 04:06:26] Failed to process group Stockton jobs: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.182)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b5594d]\n\tchromedriver!(No symbol) [0x7ff6a3b2c792]\n\tchromedriver!(No symbol) [0x7ff6a3be0536]\n\tchromedriver!(No symbol) [0x7ff6a3bfd902]\n\tchromedriver!(No symbol) [0x7ff6a3ba2e6c]\n\tchromedriver!(No symbol) [0x7ff6a3ba3d93]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff6a3fed9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n",
+      "[2026-07-25 04:06:26] Waiting 20-30 Sec after failure...",
+      "[2026-07-25 04:06:51] \nProcessing group: Bay Area Indians Group",
+      "[2026-07-25 04:06:51] Navigating to group: https://www.facebook.com/groups/bayareaindiansgroup",
+      "[2026-07-25 04:06:51] Failed to post to group https://www.facebook.com/groups/bayareaindiansgroup: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.182)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b5594d]\n\tchromedriver!(No symbol) [0x7ff6a3b2c792]\n\tchromedriver!(No symbol) [0x7ff6a3be0536]\n\tchromedriver!(No symbol) [0x7ff6a3bfd902]\n\tchromedriver!(No symbol) [0x7ff6a3ba2e6c]\n\tchromedriver!(No symbol) [0x7ff6a3ba3d93]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff6a3fed9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n",
+      "[2026-07-25 04:06:51] Failed to process group Bay Area Indians Group: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.182)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b5594d]\n\tchromedriver!(No symbol) [0x7ff6a3b2c792]\n\tchromedriver!(No symbol) [0x7ff6a3be0536]\n\tchromedriver!(No symbol) [0x7ff6a3bfd902]\n\tchromedriver!(No symbol) [0x7ff6a3ba2e6c]\n\tchromedriver!(No symbol) [0x7ff6a3ba3d93]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff6a3fed9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n",
+      "[2026-07-25 04:06:51] Waiting 20-30 Sec after failure...",
+      "[2026-07-25 04:07:14] \nProcessing group: San Jose Bay Area Indians",
+      "[2026-07-25 04:07:14] Navigating to group: https://www.facebook.com/groups/925629194170013",
+      "[2026-07-25 04:07:14] Failed to post to group https://www.facebook.com/groups/925629194170013: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.182)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b5594d]\n\tchromedriver!(No symbol) [0x7ff6a3b2c792]\n\tchromedriver!(No symbol) [0x7ff6a3be0536]\n\tchromedriver!(No symbol) [0x7ff6a3bfd902]\n\tchromedriver!(No symbol) [0x7ff6a3ba2e6c]\n\tchromedriver!(No symbol) [0x7ff6a3ba3d93]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff6a3fed9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n",
+      "[2026-07-25 04:07:14] Failed to process group San Jose Bay Area Indians: Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=150.0.7871.182)\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d25+155a5]\n\tchromedriver!GetHandleVerifier [0x7ff6a4000d80+15600]\n\tchromedriver!(No symbol) [0x7ff6a3b5594d]\n\tchromedriver!(No symbol) [0x7ff6a3b2c792]\n\tchromedriver!(No symbol) [0x7ff6a3be0536]\n\tchromedriver!(No symbol) [0x7ff6a3bfd902]\n\tchromedriver!(No symbol) [0x7ff6a3ba2e6c]\n\tchromedriver!(No symbol) [0x7ff6a3ba3d93]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e6431+5facb1]\n\tchromedriver!GetHandleVerifier [0x7ff6a45e0a9b+5f531b]\n\tchromedriver!GetHandleVerifier [0x7ff6a4605865+61a0e5]\n\tchromedriver!GetHandleVerifier [0x7ff6a401dace+3234e]\n\tchromedriver!GetHandleVerifier [0x7ff6a402661c+3ae9c]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ab74+1f3f4]\n\tchromedriver!GetHandleVerifier [0x7ff6a400ad04+1f584]\n\tchromedriver!GetHandleVerifier [0x7ff6a3fed9d7+2257]\n\tKERNEL32!BaseThreadInitThunk [0x7ff9e3aae957+17]\n\tntdll!RtlUserThreadStart [0x7ff9e584ad6c+2c]\n",
+      "[2026-07-25 04:07:14] Waiting 20-30 Sec after failure...",
+      "[2026-07-25 04:07:44] \nAutomation Summary:",
+      "[2026-07-25 04:07:44] Successfully posted to 0 groups",
+      "[2026-07-25 04:07:44] Failed to post to 3 groups",
+      "[2026-07-25 04:07:46] Browser closed successfully.",
+      "[2026-07-25 04:07:46] Updated last run to: 2026-07-25T04:07:46",
+      "[2026-07-25 04:07:46] Completed execution session 'Post Automation' in 7m 31s with status: WARNINGS"
+    ]
+  },
+  {
+    "timestamp": "2026-07-25 01:07:13",
+    "run_type": "Post Automation",
+    "status": "WARNINGS",
+    "duration": "10m 30s",
+    "summary": {
+      "groups_joined": 4,
+      "profile_posted": "Yes",
+      "successful_group_posts": 0,
+      "failed_group_posts": 3
+    },
+    "breakdown": [
+      {
+        "name": "Bay Area Indians Group",
+        "url": "https://www.facebook.com/groups/bayareaindiansgroup",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Indians in the Bay Area",
+        "url": "https://www.facebook.com/groups/1022672885207252",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "odds jobs Fremont ne",
+        "url": "https://www.facebook.com/groups/829448801477741",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Fremont, California (CA) | Marketplace, Buy & Sell, Jobs & Services",
+        "url": "https://www.facebook.com/groups/fremontmarket",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Personal Profile",
+        "url": "https://www.facebook.com/me",
+        "action": "profile_post",
+        "status": "SUCCESS",
+        "notes": "Posted to profile successfully"
+      },
+      {
+        "name": "Fremont, California (CA) | Marketplace, Buy & Sell, Jobs & Services",
+        "url": "https://www.facebook.com/groups/fremontmarket",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know."
+      },
+      {
+        "name": "Bay Area Indians Group",
+        "url": "https://www.facebook.com/groups/bayareaindiansgroup",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know."
+      },
+      {
+        "name": "Indians in the Bay Area",
+        "url": "https://www.facebook.com/groups/1022672885207252",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know."
+      }
+    ],
+    "logs": [
+      "[2026-07-25 01:07:13] Started execution session tracker for 'Post Automation'",
+      "[2026-07-25 01:07:13] Using local media file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 01:07:15] Navigating to Facebook...",
+      "[2026-07-25 01:07:22] Already logged in to Facebook using saved profile session.",
+      "[2026-07-25 01:07:22] Starting group auto-joining for keywords: ['bay area indians', 'Fremont jobs']",
+      "[2026-07-25 01:07:22] Searching for groups with keyword: 'bay area indians'",
+      "[2026-07-25 01:07:34] Found 50 potential groups to join for keyword 'bay area indians'",
+      "[2026-07-25 01:07:37] Clicked Join button for group: Bay Area Indians Group",
+      "[2026-07-25 01:07:42] Successfully added group 'Bay Area Indians Group' (https://www.facebook.com/groups/bayareaindiansgroup) to groups_config.json.",
+      "[2026-07-25 01:07:42] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 01:08:43] Clicked Join button for group: Indians in the Bay Area",
+      "[2026-07-25 01:08:50] Successfully added group 'Indians in the Bay Area' (https://www.facebook.com/groups/1022672885207252) to groups_config.json.",
+      "[2026-07-25 01:08:50] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 01:09:41] Searching for groups with keyword: 'Fremont jobs'",
+      "[2026-07-25 01:09:56] Found 52 potential groups to join for keyword 'Fremont jobs'",
+      "[2026-07-25 01:09:59] Clicked Join button for group: odds jobs Fremont ne",
+      "[2026-07-25 01:10:05] Successfully added group 'odds jobs Fremont ne' (https://www.facebook.com/groups/829448801477741) to groups_config.json.",
+      "[2026-07-25 01:10:05] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 01:10:59] Clicked Join button for group: Fremont, California (CA) | Marketplace, Buy & Sell, Jobs & Services",
+      "[2026-07-25 01:11:03] Successfully added group 'Fremont, California (CA) | Marketplace, Buy & Sell, Jobs & Services' (https://www.facebook.com/groups/fremontmarket) to groups_config.json.",
+      "[2026-07-25 01:11:03] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 01:12:02] Completed auto-joining phase. Waiting 1min before posting...",
+      "[2026-07-25 01:12:56] Posting to personal profile page...",
+      "[2026-07-25 01:12:56] Navigating to personal profile page...",
+      "[2026-07-25 01:13:18] Typed post message successfully.",
+      "[2026-07-25 01:13:20] Attaching file to profile: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 01:13:21] Attached file to profile post.",
+      "[2026-07-25 01:13:31] Successfully posted to profile!",
+      "[2026-07-25 01:13:36] Successfully posted to profile. Waiting 1 minute before posting to groups...",
+      "[2026-07-25 01:14:34] Reloaded target groups from C:\\Users\\VISHNU VARDHAN REDDY\\OneDrive\\Desktop\\FB Automation\\project-facebook-post-automation\\facebook_groups_automate\\groups_config.json (Total groups: 4).",
+      "[2026-07-25 01:14:34] Selected 3 random groups to post to: ['Fremont, California (CA) | Marketplace, Buy & Sell, Jobs & Services', 'Bay Area Indians Group', 'Indians in the Bay Area']",
+      "[2026-07-25 01:14:34] \nProcessing group: Fremont, California (CA) | Marketplace, Buy & Sell, Jobs & Services",
+      "[2026-07-25 01:14:34] Navigating to group: https://www.facebook.com/groups/fremontmarket",
+      "[2026-07-25 01:14:56] Typed post message successfully.",
+      "[2026-07-25 01:14:59] Attaching file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 01:14:59] Attached image file to post.",
+      "[2026-07-25 01:15:09] Failed to post to group https://www.facebook.com/groups/fremontmarket: Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know.",
+      "[2026-07-25 01:15:09] Failed to process group Fremont, California (CA) | Marketplace, Buy & Sell, Jobs & Services: Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know.",
+      "[2026-07-25 01:15:09] Waiting 20-30 Sec after failure...",
+      "[2026-07-25 01:15:36] \nProcessing group: Bay Area Indians Group",
+      "[2026-07-25 01:15:36] Navigating to group: https://www.facebook.com/groups/bayareaindiansgroup",
+      "[2026-07-25 01:16:01] Typed post message successfully.",
+      "[2026-07-25 01:16:04] Attaching file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 01:16:04] Attached image file to post.",
+      "[2026-07-25 01:16:12] Failed to post to group https://www.facebook.com/groups/bayareaindiansgroup: Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know.",
+      "[2026-07-25 01:16:12] Failed to process group Bay Area Indians Group: Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know.",
+      "[2026-07-25 01:16:12] Waiting 20-30 Sec after failure...",
+      "[2026-07-25 01:16:41] \nProcessing group: Indians in the Bay Area",
+      "[2026-07-25 01:16:41] Navigating to group: https://www.facebook.com/groups/1022672885207252",
+      "[2026-07-25 01:17:07] Typed post message successfully.",
+      "[2026-07-25 01:17:10] Attaching file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 01:17:10] Attached image file to post.",
+      "[2026-07-25 01:17:18] Failed to post to group https://www.facebook.com/groups/1022672885207252: Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know.",
+      "[2026-07-25 01:17:18] Failed to process group Indians in the Bay Area: Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know.",
+      "[2026-07-25 01:17:18] Waiting 20-30 Sec after failure...",
+      "[2026-07-25 01:17:41] \nAutomation Summary:",
+      "[2026-07-25 01:17:41] Successfully posted to 0 groups",
+      "[2026-07-25 01:17:41] Failed to post to 3 groups",
+      "[2026-07-25 01:17:43] Browser closed successfully.",
+      "[2026-07-25 01:17:43] Updated last run to: 2026-07-25T01:17:43",
+      "[2026-07-25 01:17:43] Completed execution session 'Post Automation' in 10m 30s with status: WARNINGS"
+    ]
+  },
+  {
+    "timestamp": "2026-07-25 00:52:47",
+    "run_type": "Post Automation",
+    "status": "WARNINGS",
+    "duration": "10m 24s",
+    "summary": {
+      "groups_joined": 4,
+      "profile_posted": "Yes",
+      "successful_group_posts": 0,
+      "failed_group_posts": 3
+    },
+    "breakdown": [
+      {
+        "name": "Indians in the Bay Area",
+        "url": "https://www.facebook.com/groups/1022672885207252",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Bay Area Indians Group",
+        "url": "https://www.facebook.com/groups/bayareaindiansgroup",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "odds jobs Fremont ne",
+        "url": "https://www.facebook.com/groups/829448801477741",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Fremont, California (CA) | Marketplace, Buy & Sell, Jobs & Services",
+        "url": "https://www.facebook.com/groups/fremontmarket",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Personal Profile",
+        "url": "https://www.facebook.com/me",
+        "action": "profile_post",
+        "status": "SUCCESS",
+        "notes": "Posted to profile successfully"
+      },
+      {
+        "name": "Indians in the Bay Area",
+        "url": "https://www.facebook.com/groups/1022672885207252",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know."
+      },
+      {
+        "name": "odds jobs Fremont ne",
+        "url": "https://www.facebook.com/groups/829448801477741",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know."
+      },
+      {
+        "name": "Fremont, California (CA) | Marketplace, Buy & Sell, Jobs & Services",
+        "url": "https://www.facebook.com/groups/fremontmarket",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know."
+      }
+    ],
+    "logs": [
+      "[2026-07-25 00:52:47] Started execution session tracker for 'Post Automation'",
+      "[2026-07-25 00:52:47] Using local media file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 00:52:49] Navigating to Facebook...",
+      "[2026-07-25 00:52:57] Already logged in to Facebook using saved profile session.",
+      "[2026-07-25 00:52:57] Starting group auto-joining for keywords: ['bay area indians', 'Fremont jobs']",
+      "[2026-07-25 00:52:57] Searching for groups with keyword: 'bay area indians'",
+      "[2026-07-25 00:53:14] Found 50 potential groups to join for keyword 'bay area indians'",
+      "[2026-07-25 00:53:17] Clicked Join button for group: Indians in the Bay Area",
+      "[2026-07-25 00:53:24] Successfully added group 'Indians in the Bay Area' (https://www.facebook.com/groups/1022672885207252) to groups_config.json.",
+      "[2026-07-25 00:53:24] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 00:54:20] Clicked Join button for group: Bay Area Indians Group",
+      "[2026-07-25 00:54:26] Successfully added group 'Bay Area Indians Group' (https://www.facebook.com/groups/bayareaindiansgroup) to groups_config.json.",
+      "[2026-07-25 00:54:26] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 00:55:17] Searching for groups with keyword: 'Fremont jobs'",
+      "[2026-07-25 00:55:33] Found 52 potential groups to join for keyword 'Fremont jobs'",
+      "[2026-07-25 00:55:37] Clicked Join button for group: odds jobs Fremont ne",
+      "[2026-07-25 00:55:43] Successfully added group 'odds jobs Fremont ne' (https://www.facebook.com/groups/829448801477741) to groups_config.json.",
+      "[2026-07-25 00:55:43] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 00:56:42] Clicked Join button for group: Fremont, California (CA) | Marketplace, Buy & Sell, Jobs & Services",
+      "[2026-07-25 00:56:47] Successfully added group 'Fremont, California (CA) | Marketplace, Buy & Sell, Jobs & Services' (https://www.facebook.com/groups/fremontmarket) to groups_config.json.",
+      "[2026-07-25 00:56:47] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 00:57:38] Completed auto-joining phase. Waiting 1min before posting...",
+      "[2026-07-25 00:58:29] Posting to personal profile page...",
+      "[2026-07-25 00:58:29] Navigating to personal profile page...",
+      "[2026-07-25 00:58:54] Typed post message successfully.",
+      "[2026-07-25 00:58:56] Attaching file to profile: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 00:58:56] Attached file to profile post.",
+      "[2026-07-25 00:59:07] Successfully posted to profile!",
+      "[2026-07-25 00:59:12] Successfully posted to profile. Waiting 1 minute before posting to groups...",
+      "[2026-07-25 01:00:10] Reloaded target groups from C:\\Users\\VISHNU VARDHAN REDDY\\OneDrive\\Desktop\\FB Automation\\project-facebook-post-automation\\facebook_groups_automate\\groups_config.json (Total groups: 4).",
+      "[2026-07-25 01:00:10] Selected 3 random groups to post to: ['Indians in the Bay Area', 'odds jobs Fremont ne', 'Fremont, California (CA) | Marketplace, Buy & Sell, Jobs & Services']",
+      "[2026-07-25 01:00:10] \nProcessing group: Indians in the Bay Area",
+      "[2026-07-25 01:00:10] Navigating to group: https://www.facebook.com/groups/1022672885207252",
+      "[2026-07-25 01:00:32] Typed post message successfully.",
+      "[2026-07-25 01:00:34] Attaching file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 01:00:34] Attached image file to post.",
+      "[2026-07-25 01:00:43] Failed to post to group https://www.facebook.com/groups/1022672885207252: Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know.",
+      "[2026-07-25 01:00:43] Failed to process group Indians in the Bay Area: Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know.",
+      "[2026-07-25 01:00:43] Waiting 20-30 Sec after failure...",
+      "[2026-07-25 01:01:10] \nProcessing group: odds jobs Fremont ne",
+      "[2026-07-25 01:01:10] Navigating to group: https://www.facebook.com/groups/829448801477741",
+      "[2026-07-25 01:01:31] Typed post message successfully.",
+      "[2026-07-25 01:01:34] Attaching file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 01:01:34] Attached image file to post.",
+      "[2026-07-25 01:01:44] Failed to post to group https://www.facebook.com/groups/829448801477741: Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know.",
+      "[2026-07-25 01:01:44] Failed to process group odds jobs Fremont ne: Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know.",
+      "[2026-07-25 01:01:44] Waiting 20-30 Sec after failure...",
+      "[2026-07-25 01:02:11] \nProcessing group: Fremont, California (CA) | Marketplace, Buy & Sell, Jobs & Services",
+      "[2026-07-25 01:02:11] Navigating to group: https://www.facebook.com/groups/fremontmarket",
+      "[2026-07-25 01:02:36] Typed post message successfully.",
+      "[2026-07-25 01:02:38] Attaching file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 01:02:38] Attached image file to post.",
+      "[2026-07-25 01:02:48] Failed to post to group https://www.facebook.com/groups/fremontmarket: Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know.",
+      "[2026-07-25 01:02:48] Failed to process group Fremont, California (CA) | Marketplace, Buy & Sell, Jobs & Services: Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know.",
+      "[2026-07-25 01:02:48] Waiting 20-30 Sec after failure...",
+      "[2026-07-25 01:03:09] \nAutomation Summary:",
+      "[2026-07-25 01:03:09] Successfully posted to 0 groups",
+      "[2026-07-25 01:03:09] Failed to post to 3 groups",
+      "[2026-07-25 01:03:11] Browser closed successfully.",
+      "[2026-07-25 01:03:11] Updated last run to: 2026-07-25T01:03:11",
+      "[2026-07-25 01:03:11] Completed execution session 'Post Automation' in 10m 24s with status: WARNINGS"
+    ]
+  },
+  {
+    "timestamp": "2026-07-25 00:48:20",
+    "run_type": "Post Automation",
+    "status": "WARNINGS",
+    "duration": "0s",
+    "summary": {
+      "groups_joined": 0,
+      "profile_posted": "No",
+      "successful_group_posts": 2,
+      "failed_group_posts": 1
+    },
+    "breakdown": [
+      {
+        "name": "Indians in Bay Area",
+        "url": "https://www.facebook.com/groups/267713531651071",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      },
+      {
+        "name": "Indians in Dublin, CA",
+        "url": "https://www.facebook.com/groups/182612782231333",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Button click timeout"
+      },
+      {
+        "name": "BAY AREA DESI Corner",
+        "url": "https://www.facebook.com/groups/531019197100658",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      }
+    ],
+    "logs": [
+      "[2026-07-25 00:48:20] Started execution session tracker for 'Post Automation'",
+      "[2026-07-25 00:48:20] Completed execution session 'Post Automation' in 0s with status: WARNINGS"
+    ]
+  },
+  {
+    "timestamp": "2026-07-25 00:34:04",
+    "run_type": "Post Automation",
+    "status": "WARNINGS",
+    "duration": "10m 51s",
+    "summary": {
+      "groups_joined": 4,
+      "profile_posted": "Yes",
+      "successful_group_posts": 0,
+      "failed_group_posts": 3
+    },
+    "breakdown": [
+      {
+        "name": "indians in California",
+        "url": "https://www.facebook.com/groups/1113080946827337",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Telugu People in Bay Area",
+        "url": "https://www.facebook.com/groups/730613967331377",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Stockton jobs",
+        "url": "https://www.facebook.com/groups/502878016552565",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Jobs in Stockton California",
+        "url": "https://www.facebook.com/groups/898302424739669",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Personal Profile",
+        "url": "https://www.facebook.com/me",
+        "action": "profile_post",
+        "status": "SUCCESS",
+        "notes": "Posted to profile successfully"
+      },
+      {
+        "name": "odds jobs Fremont ne",
+        "url": "https://www.facebook.com/groups/829448801477741",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know."
+      },
+      {
+        "name": "Indians in the Bay Area",
+        "url": "https://www.facebook.com/groups/1022672885207252",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know."
+      },
+      {
+        "name": "Stockton jobs",
+        "url": "https://www.facebook.com/groups/502878016552565",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know."
+      }
+    ],
+    "logs": [
+      "[2026-07-25 00:34:04] Started execution session tracker for 'Post Automation'",
+      "[2026-07-25 00:34:04] Using local media file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 00:34:14] Navigating to Facebook...",
+      "[2026-07-25 00:34:26] Already logged in to Facebook using saved profile session.",
+      "[2026-07-25 00:34:26] Starting group auto-joining for keywords: ['bay area indians', 'Fremont jobs']",
+      "[2026-07-25 00:34:26] Searching for groups with keyword: 'bay area indians'",
+      "[2026-07-25 00:34:38] Found 50 potential groups to join for keyword 'bay area indians'",
+      "[2026-07-25 00:34:41] Clicked Join button for group: indians in California",
+      "[2026-07-25 00:34:46] Successfully added group 'indians in California' (https://www.facebook.com/groups/1113080946827337) to groups_config.json.",
+      "[2026-07-25 00:34:46] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 00:35:47] Clicked Join button for group: Telugu People in Bay Area",
+      "[2026-07-25 00:35:51] Successfully added group 'Telugu People in Bay Area' (https://www.facebook.com/groups/730613967331377) to groups_config.json.",
+      "[2026-07-25 00:35:51] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 00:36:50] Searching for groups with keyword: 'Fremont jobs'",
+      "[2026-07-25 00:37:02] Found 48 potential groups to join for keyword 'Fremont jobs'",
+      "[2026-07-25 00:37:05] Clicked Join button for group: Stockton jobs",
+      "[2026-07-25 00:37:09] Successfully added group 'Stockton jobs' (https://www.facebook.com/groups/502878016552565) to groups_config.json.",
+      "[2026-07-25 00:37:09] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 00:38:09] Clicked Join button for group: Jobs in Stockton California",
+      "[2026-07-25 00:38:15] Successfully added group 'Jobs in Stockton California' (https://www.facebook.com/groups/898302424739669) to groups_config.json.",
+      "[2026-07-25 00:38:15] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-25 00:39:10] Completed auto-joining phase. Waiting 1min before posting...",
+      "[2026-07-25 00:40:07] Posting to personal profile page...",
+      "[2026-07-25 00:40:07] Navigating to personal profile page...",
+      "[2026-07-25 00:40:29] Typed post message successfully.",
+      "[2026-07-25 00:40:33] Attaching file to profile: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 00:40:33] Attached file to profile post.",
+      "[2026-07-25 00:40:44] Successfully posted to profile!",
+      "[2026-07-25 00:40:48] Successfully posted to profile. Waiting 1 minute before posting to groups...",
+      "[2026-07-25 00:41:47] Reloaded target groups from C:\\Users\\VISHNU VARDHAN REDDY\\OneDrive\\Desktop\\FB Automation\\project-facebook-post-automation\\facebook_groups_automate\\groups_config.json (Total groups: 12).",
+      "[2026-07-25 00:41:47] Selected 3 random groups to post to: ['odds jobs Fremont ne', 'Indians in the Bay Area', 'Stockton jobs']",
+      "[2026-07-25 00:41:47] \nProcessing group: odds jobs Fremont ne",
+      "[2026-07-25 00:41:47] Navigating to group: https://www.facebook.com/groups/829448801477741",
+      "[2026-07-25 00:42:08] Typed post message successfully.",
+      "[2026-07-25 00:42:11] Attaching file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 00:42:11] Clicking Photo/Video button inside dialog...",
+      "[2026-07-25 00:42:14] Attached image file to post.",
+      "[2026-07-25 00:42:23] Failed to post to group https://www.facebook.com/groups/829448801477741: Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know.",
+      "[2026-07-25 00:42:23] Failed to process group odds jobs Fremont ne: Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know.",
+      "[2026-07-25 00:42:23] Waiting 20-30 Sec after failure...",
+      "[2026-07-25 00:42:45] \nProcessing group: Indians in the Bay Area",
+      "[2026-07-25 00:42:45] Navigating to group: https://www.facebook.com/groups/1022672885207252",
+      "[2026-07-25 00:43:07] Typed post message successfully.",
+      "[2026-07-25 00:43:10] Attaching file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 00:43:10] Clicking Photo/Video button inside dialog...",
+      "[2026-07-25 00:43:13] Attached image file to post.",
+      "[2026-07-25 00:43:23] Failed to post to group https://www.facebook.com/groups/1022672885207252: Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know.",
+      "[2026-07-25 00:43:23] Failed to process group Indians in the Bay Area: Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know.",
+      "[2026-07-25 00:43:23] Waiting 20-30 Sec after failure...",
+      "[2026-07-25 00:43:45] \nProcessing group: Stockton jobs",
+      "[2026-07-25 00:43:45] Navigating to group: https://www.facebook.com/groups/502878016552565",
+      "[2026-07-25 00:44:13] Typed post message successfully.",
+      "[2026-07-25 00:44:15] Attaching file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-25 00:44:15] Clicking Photo/Video button inside dialog...",
+      "[2026-07-25 00:44:17] Attached image file to post.",
+      "[2026-07-25 00:44:27] Failed to post to group https://www.facebook.com/groups/502878016552565: Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know.",
+      "[2026-07-25 00:44:27] Failed to process group Stockton jobs: Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know.",
+      "[2026-07-25 00:44:27] Waiting 20-30 Sec after failure...",
+      "[2026-07-25 00:44:53] \nAutomation Summary:",
+      "[2026-07-25 00:44:53] Successfully posted to 0 groups",
+      "[2026-07-25 00:44:53] Failed to post to 3 groups",
+      "[2026-07-25 00:44:55] Browser closed successfully.",
+      "[2026-07-25 00:44:55] Updated last run to: 2026-07-25T00:44:55",
+      "[2026-07-25 00:44:55] Completed execution session 'Post Automation' in 10m 51s with status: WARNINGS"
+    ]
+  },
+  {
+    "timestamp": "2026-07-25 00:18:03",
+    "run_type": "Post Automation",
+    "status": "WARNINGS",
+    "duration": "0s",
+    "summary": {
+      "groups_joined": 0,
+      "profile_posted": "No",
+      "successful_group_posts": 2,
+      "failed_group_posts": 1
+    },
+    "breakdown": [
+      {
+        "name": "Indians in Bay Area",
+        "url": "https://www.facebook.com/groups/267713531651071",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      },
+      {
+        "name": "Indians in Dublin, CA",
+        "url": "https://www.facebook.com/groups/182612782231333",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Button click timeout"
+      },
+      {
+        "name": "BAY AREA DESI Corner",
+        "url": "https://www.facebook.com/groups/531019197100658",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      }
+    ],
+    "logs": [
+      "[2026-07-25 00:18:03] Started execution session tracker for 'Post Automation'",
+      "[2026-07-25 00:18:03] Completed execution session 'Post Automation' in 0s with status: WARNINGS"
+    ]
+  },
+  {
+    "timestamp": "2026-07-25 00:02:19",
+    "run_type": "Post Automation",
+    "status": "WARNINGS",
+    "duration": "0s",
+    "summary": {
+      "groups_joined": 0,
+      "profile_posted": "No",
+      "successful_group_posts": 2,
+      "failed_group_posts": 1
+    },
+    "breakdown": [
+      {
+        "name": "Indians in Bay Area",
+        "url": "https://www.facebook.com/groups/267713531651071",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      },
+      {
+        "name": "Indians in Dublin, CA",
+        "url": "https://www.facebook.com/groups/182612782231333",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Button click timeout"
+      },
+      {
+        "name": "BAY AREA DESI Corner",
+        "url": "https://www.facebook.com/groups/531019197100658",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      }
+    ],
+    "logs": [
+      "[2026-07-25 00:02:19] Started execution session tracker for 'Post Automation'",
+      "[2026-07-25 00:02:19] Completed execution session 'Post Automation' in 0s with status: WARNINGS"
+    ]
+  },
+  {
+    "timestamp": "2026-07-24 23:42:07",
+    "run_type": "Post Automation",
+    "status": "WARNINGS",
+    "duration": "11m 15s",
+    "summary": {
+      "groups_joined": 4,
+      "profile_posted": "Yes",
+      "successful_group_posts": 1,
+      "failed_group_posts": 2
+    },
+    "breakdown": [
+      {
+        "name": "Desis in the Bay Area",
+        "url": "https://www.facebook.com/groups/2538678109793925",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "San Jose Bay Area Indians",
+        "url": "https://www.facebook.com/groups/925629194170013",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Fremont, California (CA) | Marketplace, Buy & Sell, Jobs & Services",
+        "url": "https://www.facebook.com/groups/fremontmarket",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Jobs in Alameda California - Hiring in Oakland, Fremont, Hayward & Berkeley",
+        "url": "https://www.facebook.com/groups/jobs.alameda",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Personal Profile",
+        "url": "https://www.facebook.com/me",
+        "action": "profile_post",
+        "status": "SUCCESS",
+        "notes": "Posted to profile successfully"
+      },
+      {
+        "name": "Desis in the Bay Area",
+        "url": "https://www.facebook.com/groups/2538678109793925",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      },
+      {
+        "name": "Indians in the Bay Area",
+        "url": "https://www.facebook.com/groups/1022672885207252",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know."
+      },
+      {
+        "name": "Jobs in Alameda California - Hiring in Oakland, Fremont, Hayward & Berkeley",
+        "url": "https://www.facebook.com/groups/jobs.alameda",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know."
+      }
+    ],
+    "logs": [
+      "[2026-07-24 23:42:07] Started execution session tracker for 'Post Automation'",
+      "[2026-07-24 23:42:07] Using local media file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-24 23:42:09] Navigating to Facebook...",
+      "[2026-07-24 23:42:17] Already logged in to Facebook using saved profile session.",
+      "[2026-07-24 23:42:17] Starting group auto-joining for keywords: ['bay area indians', 'Fremont jobs']",
+      "[2026-07-24 23:42:17] Searching for groups with keyword: 'bay area indians'",
+      "[2026-07-24 23:42:33] Found 50 potential groups to join for keyword 'bay area indians'",
+      "[2026-07-24 23:42:35] Clicked Join button for group: Desis in the Bay Area",
+      "[2026-07-24 23:42:42] Successfully added group 'Desis in the Bay Area' (https://www.facebook.com/groups/2538678109793925) to groups_config.json.",
+      "[2026-07-24 23:42:42] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-24 23:43:38] Clicked Join button for group: San Jose Bay Area Indians",
+      "[2026-07-24 23:43:42] Successfully added group 'San Jose Bay Area Indians' (https://www.facebook.com/groups/925629194170013) to groups_config.json.",
+      "[2026-07-24 23:43:42] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-24 23:44:40] Searching for groups with keyword: 'Fremont jobs'",
+      "[2026-07-24 23:44:57] Found 52 potential groups to join for keyword 'Fremont jobs'",
+      "[2026-07-24 23:45:00] Clicked Join button for group: Fremont, California (CA) | Marketplace, Buy & Sell, Jobs & Services",
+      "[2026-07-24 23:45:04] Successfully added group 'Fremont, California (CA) | Marketplace, Buy & Sell, Jobs & Services' (https://www.facebook.com/groups/fremontmarket) to groups_config.json.",
+      "[2026-07-24 23:45:04] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-24 23:46:01] Clicked Join button for group: Jobs in Alameda California - Hiring in Oakland, Fremont, Hayward & Berkeley",
+      "[2026-07-24 23:46:05] Successfully added group 'Jobs in Alameda California - Hiring in Oakland, Fremont, Hayward & Berkeley' (https://www.facebook.com/groups/jobs.alameda) to groups_config.json.",
+      "[2026-07-24 23:46:05] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-24 23:46:55] Completed auto-joining phase. Waiting 1min before posting...",
+      "[2026-07-24 23:47:53] Posting to personal profile page...",
+      "[2026-07-24 23:47:53] Navigating to personal profile page...",
+      "[2026-07-24 23:48:16] Typed post message successfully.",
+      "[2026-07-24 23:48:21] Attaching file to profile: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-24 23:48:22] Attached file to profile post.",
+      "[2026-07-24 23:48:34] Successfully posted to profile!",
+      "[2026-07-24 23:48:37] Successfully posted to profile. Waiting 1 minute before posting to groups...",
+      "[2026-07-24 23:49:28] Reloaded target groups from C:\\Users\\VISHNU VARDHAN REDDY\\OneDrive\\Desktop\\FB Automation\\project-facebook-post-automation\\facebook_groups_automate\\groups_config.json (Total groups: 8).",
+      "[2026-07-24 23:49:28] Selected 3 random groups to post to: ['Desis in the Bay Area', 'Indians in the Bay Area', 'Jobs in Alameda California - Hiring in Oakland, Fremont, Hayward & Berkeley']",
+      "[2026-07-24 23:49:28] \nProcessing group: Desis in the Bay Area",
+      "[2026-07-24 23:49:28] Navigating to group: https://www.facebook.com/groups/2538678109793925",
+      "[2026-07-24 23:49:59] Typed post message successfully.",
+      "[2026-07-24 23:50:02] Attaching file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-24 23:50:02] Attached image file to post.",
+      "[2026-07-24 23:50:13] Successfully posted to https://www.facebook.com/groups/2538678109793925",
+      "[2026-07-24 23:50:16] Waiting 1 min   before the next action to mimic human delay...",
+      "[2026-07-24 23:51:12] \nProcessing group: Indians in the Bay Area",
+      "[2026-07-24 23:51:12] Navigating to group: https://www.facebook.com/groups/1022672885207252",
+      "[2026-07-24 23:51:35] Typed post message successfully.",
+      "[2026-07-24 23:51:38] Attaching file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-24 23:51:38] Clicking Photo/Video button inside dialog...",
+      "[2026-07-24 23:51:40] Attached image file to post.",
+      "[2026-07-24 23:51:50] Failed to post to group https://www.facebook.com/groups/1022672885207252: Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know.",
+      "[2026-07-24 23:51:50] Failed to process group Indians in the Bay Area: Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know.",
+      "[2026-07-24 23:51:50] Waiting 20-30 Sec after failure...",
+      "[2026-07-24 23:52:20] \nProcessing group: Jobs in Alameda California - Hiring in Oakland, Fremont, Hayward & Berkeley",
+      "[2026-07-24 23:52:20] Navigating to group: https://www.facebook.com/groups/jobs.alameda",
+      "[2026-07-24 23:52:44] Typed post message successfully.",
+      "[2026-07-24 23:52:46] Attaching file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-24 23:52:46] Clicking Photo/Video button inside dialog...",
+      "[2026-07-24 23:52:49] Attached image file to post.",
+      "[2026-07-24 23:52:59] Failed to post to group https://www.facebook.com/groups/jobs.alameda: Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know.",
+      "[2026-07-24 23:52:59] Failed to process group Jobs in Alameda California - Hiring in Oakland, Fremont, Hayward & Berkeley: Post blocked by Facebook rate limit: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\n\nIf you think that this doesn't go against our Community Standards, let us know.",
+      "[2026-07-24 23:52:59] Waiting 20-30 Sec after failure...",
+      "[2026-07-24 23:53:20] \nAutomation Summary:",
+      "[2026-07-24 23:53:20] Successfully posted to 1 groups",
+      "[2026-07-24 23:53:20] Failed to post to 2 groups",
+      "[2026-07-24 23:53:23] Browser closed successfully.",
+      "[2026-07-24 23:53:23] Updated last run to: 2026-07-24T23:53:23",
+      "[2026-07-24 23:53:23] Completed execution session 'Post Automation' in 11m 15s with status: WARNINGS"
+    ]
+  },
+  {
+    "timestamp": "2026-07-24 23:23:43",
+    "run_type": "Post Automation",
+    "status": "SUCCESS",
+    "duration": "12m 13s",
+    "summary": {
+      "groups_joined": 4,
+      "profile_posted": "Yes",
+      "successful_group_posts": 3,
+      "failed_group_posts": 0
+    },
+    "breakdown": [
+      {
+        "name": "Indians in the Bay Area",
+        "url": "https://www.facebook.com/groups/1022672885207252",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Bay Area Indians Group",
+        "url": "https://www.facebook.com/groups/bayareaindiansgroup",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "odds jobs Fremont ne",
+        "url": "https://www.facebook.com/groups/829448801477741",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Now Hiring in Fremont",
+        "url": "https://www.facebook.com/groups/3806981259402387",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Personal Profile",
+        "url": "https://www.facebook.com/me",
+        "action": "profile_post",
+        "status": "SUCCESS",
+        "notes": "Posted to profile successfully"
+      },
+      {
+        "name": "odds jobs Fremont ne",
+        "url": "https://www.facebook.com/groups/829448801477741",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      },
+      {
+        "name": "Bay Area Indians Group",
+        "url": "https://www.facebook.com/groups/bayareaindiansgroup",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      },
+      {
+        "name": "Indians in the Bay Area",
+        "url": "https://www.facebook.com/groups/1022672885207252",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      }
+    ],
+    "logs": [
+      "[2026-07-24 23:23:43] Started execution session tracker for 'Post Automation'",
+      "[2026-07-24 23:23:43] Using local media file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-24 23:23:45] Navigating to Facebook...",
+      "[2026-07-24 23:23:54] Already logged in to Facebook using saved profile session.",
+      "[2026-07-24 23:23:54] Starting group auto-joining for keywords: ['bay area indians', 'Fremont jobs']",
+      "[2026-07-24 23:23:54] Searching for groups with keyword: 'bay area indians'",
+      "[2026-07-24 23:24:11] Found 50 potential groups to join for keyword 'bay area indians'",
+      "[2026-07-24 23:24:14] Clicked Join button for group: Indians in the Bay Area",
+      "[2026-07-24 23:24:18] Successfully added group 'Indians in the Bay Area' (https://www.facebook.com/groups/1022672885207252) to groups_config.json.",
+      "[2026-07-24 23:24:18] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-24 23:25:12] Clicked Join button for group: Bay Area Indians Group",
+      "[2026-07-24 23:25:19] Successfully added group 'Bay Area Indians Group' (https://www.facebook.com/groups/bayareaindiansgroup) to groups_config.json.",
+      "[2026-07-24 23:25:19] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-24 23:26:13] Searching for groups with keyword: 'Fremont jobs'",
+      "[2026-07-24 23:26:28] Found 52 potential groups to join for keyword 'Fremont jobs'",
+      "[2026-07-24 23:26:31] Clicked Join button for group: odds jobs Fremont ne",
+      "[2026-07-24 23:26:38] Successfully added group 'odds jobs Fremont ne' (https://www.facebook.com/groups/829448801477741) to groups_config.json.",
+      "[2026-07-24 23:26:38] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-24 23:27:41] Clicked Join button for group: Now Hiring in Fremont",
+      "[2026-07-24 23:27:45] Successfully added group 'Now Hiring in Fremont' (https://www.facebook.com/groups/3806981259402387) to groups_config.json.",
+      "[2026-07-24 23:27:45] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-24 23:28:43] Completed auto-joining phase. Waiting 1min before posting...",
+      "[2026-07-24 23:29:34] Posting to personal profile page...",
+      "[2026-07-24 23:29:34] Navigating to personal profile page...",
+      "[2026-07-24 23:29:57] Typed post message successfully.",
+      "[2026-07-24 23:30:03] Attaching file to profile: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-24 23:30:03] Attached file to profile post.",
+      "[2026-07-24 23:30:11] Successfully posted to profile!",
+      "[2026-07-24 23:30:19] Successfully posted to profile. Waiting 1 minute before posting to groups...",
+      "[2026-07-24 23:31:10] Reloaded target groups from C:\\Users\\VISHNU VARDHAN REDDY\\OneDrive\\Desktop\\FB Automation\\project-facebook-post-automation\\facebook_groups_automate\\groups_config.json (Total groups: 4).",
+      "[2026-07-24 23:31:10] Selected 3 random groups to post to: ['odds jobs Fremont ne', 'Bay Area Indians Group', 'Indians in the Bay Area']",
+      "[2026-07-24 23:31:10] \nProcessing group: odds jobs Fremont ne",
+      "[2026-07-24 23:31:10] Navigating to group: https://www.facebook.com/groups/829448801477741",
+      "[2026-07-24 23:31:32] Typed post message successfully.",
+      "[2026-07-24 23:31:34] Attaching file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-24 23:31:34] Clicking Photo/Video button inside dialog...",
+      "[2026-07-24 23:31:38] Attached image file to post.",
+      "[2026-07-24 23:31:43] Successfully posted to https://www.facebook.com/groups/829448801477741",
+      "[2026-07-24 23:31:50] Waiting 1 min   before the next action to mimic human delay...",
+      "[2026-07-24 23:32:45] \nProcessing group: Bay Area Indians Group",
+      "[2026-07-24 23:32:45] Navigating to group: https://www.facebook.com/groups/bayareaindiansgroup",
+      "[2026-07-24 23:33:09] Typed post message successfully.",
+      "[2026-07-24 23:33:12] Attaching file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-24 23:33:12] Clicking Photo/Video button inside dialog...",
+      "[2026-07-24 23:33:16] Attached image file to post.",
+      "[2026-07-24 23:33:21] Successfully posted to https://www.facebook.com/groups/bayareaindiansgroup",
+      "[2026-07-24 23:33:28] Waiting 1 min   before the next action to mimic human delay...",
+      "[2026-07-24 23:34:22] \nProcessing group: Indians in the Bay Area",
+      "[2026-07-24 23:34:22] Navigating to group: https://www.facebook.com/groups/1022672885207252",
+      "[2026-07-24 23:34:48] Typed post message successfully.",
+      "[2026-07-24 23:34:50] Attaching file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AIML.jpg",
+      "[2026-07-24 23:34:50] Clicking Photo/Video button inside dialog...",
+      "[2026-07-24 23:34:54] Attached image file to post.",
+      "[2026-07-24 23:34:58] Successfully posted to https://www.facebook.com/groups/1022672885207252",
+      "[2026-07-24 23:35:04] Waiting 1 min   before the next action to mimic human delay...",
+      "[2026-07-24 23:35:55] \nAutomation Summary:",
+      "[2026-07-24 23:35:55] Successfully posted to 3 groups",
+      "[2026-07-24 23:35:55] Failed to post to 0 groups",
+      "[2026-07-24 23:35:57] Browser closed successfully.",
+      "[2026-07-24 23:35:57] Updated last run to: 2026-07-24T23:35:57",
+      "[2026-07-24 23:35:57] Completed execution session 'Post Automation' in 12m 13s with status: SUCCESS"
+    ]
+  },
+  {
+    "timestamp": "2026-07-24 22:54:41",
+    "run_type": "Post Automation",
+    "status": "SUCCESS",
+    "duration": "12m 25s",
+    "summary": {
+      "groups_joined": 4,
+      "profile_posted": "Yes",
+      "successful_group_posts": 3,
+      "failed_group_posts": 0
+    },
+    "breakdown": [
+      {
+        "name": "Desis in Tracy/Lathrop/Manteca",
+        "url": "https://www.facebook.com/groups/1900738657048521",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Bay Area Desi Nanny Group",
+        "url": "https://www.facebook.com/groups/1944095356541153",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Santa Cruz County Job Posts",
+        "url": "https://www.facebook.com/groups/3038301392958456",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Jobs Available in Longmont and Boulder County area",
+        "url": "https://www.facebook.com/groups/656454408368404",
+        "action": "join",
+        "status": "SUCCESS",
+        "notes": "Clicked Join Group"
+      },
+      {
+        "name": "Personal Profile",
+        "url": "https://www.facebook.com/me",
+        "action": "profile_post",
+        "status": "SUCCESS",
+        "notes": "Posted to profile successfully"
+      },
+      {
+        "name": "Now Hiring in Fremont",
+        "url": "https://www.facebook.com/groups/3806981259402387",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      },
+      {
+        "name": "Indians in Dublin, CA",
+        "url": "https://www.facebook.com/groups/182612782231333",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      },
+      {
+        "name": "Fremont, California (CA) | Marketplace, Buy & Sell, Jobs & Services",
+        "url": "https://www.facebook.com/groups/fremontmarket",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      }
+    ],
+    "logs": [
+      "[2026-07-24 22:54:41] Started execution session tracker for 'Post Automation'",
+      "[2026-07-24 22:54:41] Using local media file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AI.jpg",
+      "[2026-07-24 22:54:43] Navigating to Facebook...",
+      "[2026-07-24 22:54:58] Already logged in to Facebook using saved profile session.",
+      "[2026-07-24 22:54:58] Starting group auto-joining for keywords: ['bay area indians', 'Fremont jobs']",
+      "[2026-07-24 22:54:58] Searching for groups with keyword: 'bay area indians'",
+      "[2026-07-24 22:55:14] Found 48 potential groups to join for keyword 'bay area indians'",
+      "[2026-07-24 22:55:17] Clicked Join button for group: Desis in Tracy/Lathrop/Manteca",
+      "[2026-07-24 22:55:23] Successfully added group 'Desis in Tracy/Lathrop/Manteca' (https://www.facebook.com/groups/1900738657048521) to groups_config.json.",
+      "[2026-07-24 22:55:23] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-24 22:56:26] Clicked Join button for group: Bay Area Desi Nanny Group",
+      "[2026-07-24 22:56:31] Successfully added group 'Bay Area Desi Nanny Group' (https://www.facebook.com/groups/1944095356541153) to groups_config.json.",
+      "[2026-07-24 22:56:31] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-24 22:57:28] Searching for groups with keyword: 'Fremont jobs'",
+      "[2026-07-24 22:57:43] Found 52 potential groups to join for keyword 'Fremont jobs'",
+      "[2026-07-24 22:57:46] Clicked Join button for group: Santa Cruz County Job Posts",
+      "[2026-07-24 22:57:52] Successfully added group 'Santa Cruz County Job Posts' (https://www.facebook.com/groups/3038301392958456) to groups_config.json.",
+      "[2026-07-24 22:57:52] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-24 22:58:55] Clicked Join button for group: Jobs Available in Longmont and Boulder County area",
+      "[2026-07-24 22:59:00] Successfully added group 'Jobs Available in Longmont and Boulder County area' (https://www.facebook.com/groups/656454408368404) to groups_config.json.",
+      "[2026-07-24 22:59:00] Waiting 1 minute before the next action to mimic human delay...",
+      "[2026-07-24 22:59:53] Completed auto-joining phase. Waiting 1min before posting...",
+      "[2026-07-24 23:00:48] Posting to personal profile page...",
+      "[2026-07-24 23:00:48] Navigating to personal profile page...",
+      "[2026-07-24 23:01:09] Typed post message successfully.",
+      "[2026-07-24 23:01:14] Attaching file to profile: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AI.jpg",
+      "[2026-07-24 23:01:14] Attached file to profile post.",
+      "[2026-07-24 23:01:20] Successfully posted to profile!",
+      "[2026-07-24 23:01:26] Successfully posted to profile. Waiting 1 minute before posting to groups...",
+      "[2026-07-24 23:02:19] Reloaded target groups from C:\\Users\\VISHNU VARDHAN REDDY\\OneDrive\\Desktop\\FB Automation\\project-facebook-post-automation\\facebook_groups_automate\\groups_config.json (Total groups: 24).",
+      "[2026-07-24 23:02:19] Selected 3 random groups to post to: ['Now Hiring in Fremont', 'Indians in Dublin, CA', 'Fremont, California (CA) | Marketplace, Buy & Sell, Jobs & Services']",
+      "[2026-07-24 23:02:19] \nProcessing group: Now Hiring in Fremont",
+      "[2026-07-24 23:02:19] Navigating to group: https://www.facebook.com/groups/3806981259402387",
+      "[2026-07-24 23:02:40] Typed post message successfully.",
+      "[2026-07-24 23:02:42] Attaching file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AI.jpg",
+      "[2026-07-24 23:02:42] Clicking Photo/Video button inside dialog...",
+      "[2026-07-24 23:02:44] Attached image file to post.",
+      "[2026-07-24 23:02:49] Successfully posted to https://www.facebook.com/groups/3806981259402387",
+      "[2026-07-24 23:02:58] Waiting 1 min   before the next action to mimic human delay...",
+      "[2026-07-24 23:03:52] \nProcessing group: Indians in Dublin, CA",
+      "[2026-07-24 23:03:52] Navigating to group: https://www.facebook.com/groups/182612782231333",
+      "[2026-07-24 23:04:16] Typed post message successfully.",
+      "[2026-07-24 23:04:18] Attaching file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AI.jpg",
+      "[2026-07-24 23:04:18] Clicking Photo/Video button inside dialog...",
+      "[2026-07-24 23:04:21] Attached image file to post.",
+      "[2026-07-24 23:04:27] Successfully posted to https://www.facebook.com/groups/182612782231333",
+      "[2026-07-24 23:04:35] Waiting 1 min   before the next action to mimic human delay...",
+      "[2026-07-24 23:05:30] \nProcessing group: Fremont, California (CA) | Marketplace, Buy & Sell, Jobs & Services",
+      "[2026-07-24 23:05:30] Navigating to group: https://www.facebook.com/groups/fremontmarket",
+      "[2026-07-24 23:05:53] Typed post message successfully.",
+      "[2026-07-24 23:05:55] Attaching file: C:\\Users\\VISHNU VARDHAN REDDY\\Downloads\\AI.jpg",
+      "[2026-07-24 23:05:55] Clicking Photo/Video button inside dialog...",
+      "[2026-07-24 23:05:58] Attached image file to post.",
+      "[2026-07-24 23:06:03] Successfully posted to https://www.facebook.com/groups/fremontmarket",
+      "[2026-07-24 23:06:10] Waiting 1 min   before the next action to mimic human delay...",
+      "[2026-07-24 23:07:04] \nAutomation Summary:",
+      "[2026-07-24 23:07:04] Successfully posted to 3 groups",
+      "[2026-07-24 23:07:04] Failed to post to 0 groups",
+      "[2026-07-24 23:07:07] Browser closed successfully.",
+      "[2026-07-24 23:07:07] Updated last run to: 2026-07-24T23:07:07",
+      "[2026-07-24 23:07:07] Completed execution session 'Post Automation' in 12m 25s with status: SUCCESS"
+    ]
+  },
+  {
+    "timestamp": "2026-07-24 22:53:47",
+    "run_type": "Post Automation",
+    "status": "WARNINGS",
+    "duration": "0s",
+    "summary": {
+      "groups_joined": 0,
+      "profile_posted": "No",
+      "successful_group_posts": 2,
+      "failed_group_posts": 1
+    },
+    "breakdown": [
+      {
+        "name": "Indians in Bay Area",
+        "url": "https://www.facebook.com/groups/267713531651071",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      },
+      {
+        "name": "Indians in Dublin, CA",
+        "url": "https://www.facebook.com/groups/182612782231333",
+        "action": "post",
+        "status": "FAILED",
+        "notes": "Button click timeout"
+      },
+      {
+        "name": "BAY AREA DESI Corner",
+        "url": "https://www.facebook.com/groups/531019197100658",
+        "action": "post",
+        "status": "SUCCESS",
+        "notes": "Posted successfully"
+      }
+    ],
+    "logs": [
+      "[2026-07-24 22:53:47] Started execution session tracker for 'Post Automation'",
+      "[2026-07-24 22:53:47] Completed execution session 'Post Automation' in 0s with status: WARNINGS"
+    ]
+  }
+]
