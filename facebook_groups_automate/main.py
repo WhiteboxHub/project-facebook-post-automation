@@ -199,12 +199,14 @@ def main():
                 log(f"Error reloading group config: {str(e)}. Using initial list instead.")
                 active_groups = GROUPS
 
-            # Select randomly up to 3 groups present in groups_config.json
-            import random
+            # Process groups present in groups_config.json, up to MAX_GROUPS_TO_POST limit
             if active_groups:
-                num_to_select = min(3, len(active_groups))
-                target_groups = random.sample(active_groups, num_to_select)
-                log(f"Selected {num_to_select} random groups to post to: {[g.get('name', g.get('url')) for g in target_groups]}")
+                if len(active_groups) > MAX_GROUPS_TO_POST:
+                    target_groups = active_groups[:MAX_GROUPS_TO_POST]
+                    log(f"Selected {len(target_groups)} groups to post to (limited to MAX_GROUPS_TO_POST={MAX_GROUPS_TO_POST} from total {len(active_groups)}): {[g.get('name', g.get('url')) for g in target_groups]}")
+                else:
+                    target_groups = active_groups
+                    log(f"Selected all {len(target_groups)} groups to post to: {[g.get('name', g.get('url')) for g in target_groups]}")
             else:
                 target_groups = []
                 log("No groups present in groups_config.json.")
