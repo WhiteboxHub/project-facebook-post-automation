@@ -1,0 +1,8 @@
+[
+    {"POST_TO_PROFILE": "True"},
+    {"PROFILE_MEDIA_PATH": "media/profile_post.jpg"},
+    {"PROFILE_POST_TEXT": "Artificial intelligence Machine Learning - Profile Update"},
+    {"GROUP_MEDIA_PATH": "media/group_post.jpg"},
+    {"GROUP_POST_TEXT": "Artificial intelligence Machine Learning - Group Flyer"},
+    {"MAX_GROUPS_TO_JOIN": "3"}
+]

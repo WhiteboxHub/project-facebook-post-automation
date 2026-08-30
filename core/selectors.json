@@ -1,0 +1,85 @@
+{
+  "email_input": "//input[@id='email' or @name='email' or @type='email']",
+  "password_input": "//input[@id='pass' or @name='pass' or @type='password']",
+  "login_buttons": "//button[@name='login' or @type='submit' or @id='loginbutton'] | //div[@role='button' and @name='login'] | //button[text()='Log in' or text()='Log In'] | //div[@role='button']//*[text()='Log in' or text()='Log In'] | //*[text()='Log in' or text()='Log In']",
+  "logged_in_elements": "//div[@role='search'] | //a[contains(@href, '/me')] | //div[@aria-label='Account'] | //div[@aria-label='Your profile'] | //div[@role='navigation']",
+  "cookie_buttons": "//button[contains(., 'Allow') or contains(., 'Accept')]",
+  "continue_buttons": [
+    "//button[text()='Continue']",
+    "//div[@role='button']//*[text()='Continue']",
+    "//*[text()='Continue']"
+  ],
+  "use_another_profile_buttons": [
+    "//a[contains(text(), 'Use another account')]",
+    "//span[contains(text(), 'Use another account')]",
+    "//div[contains(text(), 'Use another account')]",
+    "//a[contains(text(), 'Log In to Another Account')]",
+    "//span[contains(text(), 'Log In to Another Account')]",
+    "//div[contains(text(), 'Log In to Another Account')]",
+    "//*[text()='Use another profile']",
+    "//*[contains(text(), 'Use another profile')]",
+    "//div[@data-testid='royal_profile_pic']",
+    "//a[contains(@href, '/login/device-based/')]"
+  ],
+  "group_write_box": [
+    "//div[@role='button' and .//*[contains(text(), 'Write something') or contains(text(), 'Create a public post') or contains(text(), \"What's on your mind\")]]",
+    "//div[@role='button' and (contains(@aria-label, 'Create a public post') or contains(@aria-label, 'Write something') or contains(@aria-label, 'Create a post'))]",
+    "//div[@role='button']//*[contains(text(), 'Write something')]",
+    "//div[@role='button']//*[contains(text(), 'Create a public post')]",
+    "//div[@role='button']//*[contains(text(), \"What's on your mind\")]",
+    "//*[contains(text(), 'Write something...')]",
+    "//*[contains(text(), 'Write something')]",
+    "//*[contains(text(), 'Create a public post')]",
+    "//*[contains(text(), \"What's on your mind\")]",
+    "//div[contains(@aria-label, 'Create a public post')]",
+    "//div[contains(@aria-label, 'Write something')]",
+    "//div[contains(@aria-label, 'Create a post')]",
+    "//span[contains(text(), 'Write something...')]",
+    "//span[contains(text(), 'Write something')]",
+    "//span[contains(text(), 'Create a public post')]"
+  ],
+  "group_join_check_buttons": "//div[@role='button']//span[text()='Join' or text()='Join Group' or text()='Join group']",
+  "post_input_box": [
+    "//div[@aria-label='Create post' or @aria-label='Create a public post' or contains(@aria-label, 'post') or contains(@aria-label, 'Post')]//div[@role='textbox']",
+    "//*[@role='dialog' and (contains(@aria-label, 'post') or contains(@aria-label, 'Post') or contains(@aria-label, 'create') or contains(@aria-label, 'Create'))]//div[@role='textbox']",
+    "//div[@role='dialog']//div[@role='textbox' and not(contains(@aria-label, 'comment')) and not(contains(@aria-label, 'Comment'))]",
+    "//div[@role='dialog']//div[@contenteditable='true' and not(contains(@aria-label, 'comment')) and not(contains(@aria-label, 'Comment'))]",
+    "//div[@role='textbox' and (contains(@aria-label, \"What's on your mind\") or contains(@aria-label, \"Write something\") or contains(@aria-label, \"Create a public post\"))]",
+    "//div[@contenteditable='true' and (contains(@aria-label, \"What's on your mind\") or contains(@aria-label, \"Write something\") or contains(@aria-label, \"Create a public post\"))]"
+  ],
+  "group_dialog_post_textbox_fallback": "//*[@role='dialog' and (contains(@aria-label, 'post') or contains(@aria-label, 'Post') or contains(@aria-label, 'create') or contains(@aria-label, 'Create'))]//div[@role='textbox']",
+  "photo_video_button": [
+    "//*[@role='dialog' and (contains(@aria-label, 'post') or contains(@aria-label, 'Post') or contains(@aria-label, 'create') or contains(@aria-label, 'Create'))]//div[@aria-label='Photo/video']",
+    "//*[@role='dialog' and (contains(@aria-label, 'post') or contains(@aria-label, 'Post') or contains(@aria-label, 'create') or contains(@aria-label, 'Create'))]//div[@aria-label='Photo/Video']",
+    "//div[@role='dialog']//div[@aria-label='Photo/video']",
+    "//div[@role='dialog']//div[@aria-label='Photo/Video']",
+    "//div[@role='dialog']//span[text()='Photo/video']",
+    "//div[@role='dialog']//span[text()='Photo/Video']"
+  ],
+  "dialog_file_input": "//*[@role='dialog' and (contains(@aria-label, 'post') or contains(@aria-label, 'Post') or contains(@aria-label, 'create') or contains(@aria-label, 'Create'))]//input[@type='file']",
+  "general_file_input": "//input[@type='file']",
+  "post_submit_buttons": [
+    "//*[@role='dialog' and (contains(@aria-label, 'post') or contains(@aria-label, 'Post') or contains(@aria-label, 'create') or contains(@aria-label, 'Create'))]//div[@aria-label='Post' and (@role='button' or @tabindex='0')]",
+    "//*[@role='dialog' and (contains(@aria-label, 'post') or contains(@aria-label, 'Post') or contains(@aria-label, 'create') or contains(@aria-label, 'Create'))]//div[@aria-label='Post']",
+    "//div[@role='dialog']//div[@aria-label='Post' and (@role='button' or @tabindex='0')]",
+    "//div[@role='dialog']//div[@aria-label='Post']",
+    "//div[@aria-label='Post' and (@role='button' or @tabindex='0')]",
+    "//div[@aria-label='Post']",
+    "//span[text()='Post']/ancestor::div[@role='button']",
+    "//div[contains(@aria-label, 'Post') and @role='button']"
+  ],
+  "profile_write_box": [
+    "//div[@role='button']//*[contains(text(), \"What's on your mind\")]",
+    "//*[contains(text(), \"What's on your mind\")]",
+    "//div[contains(@aria-label, \"What's on your mind\")]"
+  ],
+  "join_group_search_buttons": [
+    "//div[@role='button']//span[text()='Join' or text()='Join Group' or text()='Join group']",
+    "//span[text()='Join' or text()='Join Group' or text()='Join group']",
+    "//div[contains(@aria-label, 'Join') and not(contains(@aria-label, 'Joined')) and not(contains(@aria-label, 'Leave'))]"
+  ],
+  "group_rules_submit_buttons": "//div[@role='button']//span[text()='Submit' or text()='Agree to Rules' or text()='Agree']",
+  "follow_group_buttons": "//div[contains(@aria-label, 'Follow')]",
+  "pending_membership_buttons": "//div[@role='button']//*[text()='Requested' or text()='Pending' or text()='Cancel Request' or text()='Cancel request'] | //*[text()='Requested' or text()='Pending' or text()='Cancel Request' or text()='Cancel request'] | //div[contains(@aria-label, 'Requested') or contains(@aria-label, 'Pending')]",
+  "dom_traverse_parent_a_link": ".//a[contains(@href, '/groups/')]"
+}

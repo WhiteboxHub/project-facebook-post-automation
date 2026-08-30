@@ -46,7 +46,6 @@ def set_last_run(path="last_run.json"):
         json.dump({"last_run": now}, f)
     return now
 
-
 def validate_pdf_file(file_path):
     """Validate that the PDF file exists and is accessible."""
     if not file_path:
@@ -95,3 +94,40 @@ def save_results_to_csv(results, filename):
         
     except Exception as e:
         log(f"Error saving CSV: {str(e)}") 
+
+def get_recently_posted_groups(report_path, hours=24):
+    """Retrieve a set of normalized URLs of groups successfully posted to within the last N hours."""
+    from datetime import datetime, timedelta
+    
+    recently_posted = set()
+    if not os.path.exists(report_path):
+        return recently_posted
+        
+    try:
+        with open(report_path, "r", encoding="utf-8") as f:
+            history = json.load(f)
+            if not isinstance(history, list):
+                return recently_posted
+    except Exception:
+        return recently_posted
+        
+    cutoff_time = datetime.now() - timedelta(hours=hours)
+    
+    for run in history:
+        try:
+            run_time = datetime.strptime(run.get("timestamp", ""), "%Y-%m-%d %H:%M:%S")
+            if run_time < cutoff_time:
+                # Runs are sorted with newest first, so once we exceed the cutoff, we can stop parsing
+                break
+        except Exception:
+            continue
+            
+        breakdown = run.get("breakdown", [])
+        for item in breakdown:
+            if item.get("action") == "post" and item.get("status") == "SUCCESS":
+                url = item.get("url")
+                if url:
+                    normalized = url.strip().rstrip("/").lower()
+                    recently_posted.add(normalized)
+                    
+    return recently_posted 

@@ -1,0 +1,42 @@
+# Credentials and Environment variables
+.env
+*.env
+cred.env
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+Include/
+Lib/
+Scripts/
+
+# Python Cache and Compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE configurations
+.vscode/
+.idea/
+
+# Reorganized Program Configs & Local Database/State
+# We ignore user-specific or dynamic JSON files, but track core/selectors.json and groups/keywords.json
+core/info.json
+core/report.json
+core/last_run.json
+core/session_info.json
+groups/groups_config.json
+
+# Selenium/Chromedriver Temp files & Log files
+*.log
+ghostdriver.log
+
+# Media / Assets (usually local-only to prevent committing large binary files)
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.gif
+

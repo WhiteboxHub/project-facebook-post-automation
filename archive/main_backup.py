@@ -1,7 +1,9 @@
 from config import (
     FACEBOOK_EMAIL, FACEBOOK_PASSWORD, GROUPS,
-    KEYWORDS_TO_JOIN, POST_TO_PROFILE, MEDIA_PATH,
-    DEFAULT_POST_TEXT, MAX_GROUPS_TO_JOIN, MAX_GROUPS_TO_POST
+    KEYWORDS_TO_JOIN, POST_TO_PROFILE,
+    PROFILE_MEDIA_PATH, PROFILE_POST_TEXT,
+    GROUP_MEDIA_PATH, GROUP_POST_TEXT,
+    MAX_GROUPS_TO_JOIN, MAX_GROUPS_TO_POST
 )
 from facebook_poster import FacebookPoster
 from utils import log, get_last_run, set_last_run, human_delay
@@ -9,6 +11,71 @@ from reporter import ExecutionTracker
 import os
 import getpass
 import json
+def resolve_and_store_media(media_path):
+    if not media_path:
+        return None
+    media_path = media_path.strip('\'"')
+    if not media_path:
+        return None
+    if os.path.basename(os.path.dirname(__file__)) == "facebook_groups_automate":
+        media_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "media"))
+    else:
+        media_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "media"))
+    os.makedirs(media_dir, exist_ok=True)
+    if media_path.lower().startswith(("http://", "https://")):
+        log(f"Media path is a remote URL: {media_path}")
+        log("Downloading media and saving to project media/ folder...")
+        try:
+            import urllib.request
+            import urllib.parse
+            import time
+            parsed_url = urllib.parse.urlparse(media_path)
+            _, ext = os.path.splitext(parsed_url.path)
+            if not ext or len(ext) > 5:
+                ext = ".jpg"
+            timestamp = int(time.time())
+            filename = f"posted_image_{timestamp}{ext}"
+            filepath = os.path.join(media_dir, filename)
+            headers = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'}
+            req = urllib.request.Request(media_path, headers=headers)
+            with urllib.request.urlopen(req) as response, open(filepath, 'wb') as out_file:
+                out_file.write(response.read())
+            log(f"Successfully downloaded and saved media to: {filepath}")
+            return filepath
+        except Exception as e:
+            log(f"Error downloading media from URL: {str(e)}")
+            return None
+    else:
+        resolved_path = None
+        if os.path.exists(media_path):
+            resolved_path = os.path.abspath(media_path)
+        else:
+            fallback_path = os.path.join(media_dir, media_path)
+            if os.path.exists(fallback_path):
+                resolved_path = fallback_path
+                log(f"Found media file inside media/ folder: {resolved_path}")
+        if resolved_path:
+            if os.path.dirname(resolved_path) != media_dir:
+                try:
+                    import shutil
+                    import time
+                    _, ext = os.path.splitext(resolved_path)
+                    if not ext or len(ext) > 5:
+                        ext = ".jpg"
+                    timestamp = int(time.time())
+                    filename = f"posted_image_{timestamp}{ext}"
+                    dest_filepath = os.path.join(media_dir, filename)
+                    shutil.copy2(resolved_path, dest_filepath)
+                    log(f"Copied local media file to media/ folder: {dest_filepath}")
+                    return dest_filepath
+                except Exception as copy_err:
+                    log(f"Failed to copy local image to media/ folder: {copy_err}")
+                    return resolved_path
+            else:
+                return resolved_path
+        else:
+            log(f"Warning: Specified local media file not found: {media_path}")
+            return None
 
 
 def process_groups(poster, groups, default_post_text, media_path=None, tracker=None):
@@ -96,56 +163,29 @@ def main():
             return
 
         keywords = KEYWORDS_TO_JOIN
-        post_text = DEFAULT_POST_TEXT
-        if not post_text:
-            log("Error: DEFAULT_POST_TEXT is required. Please check info.json.")
+        profile_text = PROFILE_POST_TEXT
+        group_text = GROUP_POST_TEXT
+        profile_media = PROFILE_MEDIA_PATH
+        group_media = GROUP_MEDIA_PATH
+        post_to_profile = POST_TO_PROFILE
+
+        if post_to_profile and not profile_text:
+            log("Error: PROFILE_POST_TEXT is required when POST_TO_PROFILE is True. Please check info.json.")
             run_status = "FAILED"
             return
 
-        media_path = MEDIA_PATH
-        post_to_profile = POST_TO_PROFILE
+        if not group_text:
+            log("Error: GROUP_POST_TEXT / DEFAULT_POST_TEXT is required. Please check info.json.")
+            run_status = "FAILED"
+            return
 
-        # Resolve and validate media path (with support for remote URLs)
-        downloaded_temp_file = None
-        if media_path:
-            media_path = media_path.strip('\'"')
-            if media_path.lower().startswith(("http://", "https://")):
-                log(f"Media path is a remote URL: {media_path}")
-                log("Downloading media to a local temporary file...")
-                try:
-                    import urllib.request
-                    import urllib.parse
-                    parsed_url = urllib.parse.urlparse(media_path)
-                    _, ext = os.path.splitext(parsed_url.path)
-                    # Fallback to .jpg if no extension found or it is invalid
-                    if not ext or len(ext) > 5:
-                        ext = ".jpg"
-                    
-                    temp_filename = f"temp_media{ext}"
-                    temp_dir = os.path.abspath(os.path.dirname(__file__))
-                    temp_filepath = os.path.join(temp_dir, temp_filename)
-                    
-                    # Use a standard user-agent to bypass basic scrape protection
-                    headers = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'}
-                    req = urllib.request.Request(media_path, headers=headers)
-                    with urllib.request.urlopen(req) as response, open(temp_filepath, 'wb') as out_file:
-                        out_file.write(response.read())
-                    
-                    media_path = temp_filepath
-                    downloaded_temp_file = temp_filepath
-                    log(f"Successfully downloaded media to: {media_path}")
-                except Exception as e:
-                    log(f"Error downloading media from URL: {str(e)}")
-                    media_path = None
-            else:
-                if os.path.exists(media_path):
-                    media_path = os.path.abspath(media_path)
-                    log(f"Using local media file: {media_path}")
-                else:
-                    log(f"Warning: Specified local media file not found: {media_path}")
-                    media_path = None
-        else:
-            log("No media file provided. Posting text only.")
+        log("Resolving profile media path...")
+        profile_media_path = resolve_and_store_media(profile_media)
+        
+        log("Resolving group media path...")
+        group_media_path = resolve_and_store_media(group_media)
+
+        downloaded_temp_file = None  # Handled inside helper persistently
 
         print("="*50 + "\n")
 
@@ -160,7 +200,7 @@ def main():
             # Phase 1: Auto-join groups by keywords
             if keywords:
                 log(f"Starting group auto-joining for keywords: {keywords}")
-                poster.search_and_join_groups(keywords, max_join_per_keyword=2, tracker=tracker)
+                poster.search_and_join_groups(keywords, max_join_overall=MAX_GROUPS_TO_JOIN, tracker=tracker)
                 log("Completed auto-joining phase. Waiting 1min before posting...")
                 human_delay(50, 60)
 
@@ -174,7 +214,7 @@ def main():
                 
                 log("Posting to personal profile page...")
                 try:
-                    poster.post_to_profile(post_text, media_path)
+                    poster.post_to_profile(profile_text, profile_media_path)
                     profile_posted = True
                     log("Successfully posted to profile. Waiting 1 minute before posting to groups...")
                     tracker.add_breakdown("Personal Profile", "https://www.facebook.com/me", "profile_post", "SUCCESS", "Posted to profile successfully")
@@ -211,7 +251,7 @@ def main():
                 target_groups = []
                 log("No groups present in groups_config.json.")
             
-            successful, failed = process_groups(poster, target_groups, post_text, media_path, tracker=tracker)
+            successful, failed = process_groups(poster, target_groups, group_text, group_media_path, tracker=tracker)
             
             # Log summary
             log(f"\nAutomation Summary:")

@@ -5,8 +5,8 @@ from datetime import datetime
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from email.mime.application import MIMEApplication
-from utils import log, get_run_logs, clear_run_logs
-import config
+from core.utils import log, get_run_logs, clear_run_logs
+import core.config as config
 
 class ExecutionTracker:
     def __init__(self, run_type="Post Automation"):
@@ -59,8 +59,7 @@ class ExecutionTracker:
         }
 
         # Resolve paths
-        root_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-        report_path = os.path.join(root_dir, "report.json")
+        report_path = os.path.abspath(os.path.join(os.path.dirname(__file__), "report.json"))
 
         # 1. Update single report.json file (appends new run at index 0)
         history = []
@@ -93,7 +92,7 @@ class ExecutionTracker:
         
         # Check if email notifications are configured
         if not smtp_sender or not smtp_password or not smtp_recipient:
-            log("[WARNING] SMTP settings (sender, password, recipient) are not fully configured in cred.env. Email notification skipped.")
+            log("[WARNING] SMTP settings (sender, password, recipient) are not fully configured in cred.env or .env. Email notification skipped.")
             return
 
         timestamp = run_data["timestamp"]
